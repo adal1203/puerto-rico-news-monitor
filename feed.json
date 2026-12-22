@@ -1,0 +1,121 @@
+{
+  "updated": null,
+  "attempted": "2026-12-22T15:24:11.826718+00:00",
+  "posts": [],
+  "connections": [
+    {
+      "source": "Telemundo Puerto Rico",
+      "platform": "Website",
+      "status": "Error de conexión",
+      "detail": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "source": "WAPA / NotiCentro",
+      "platform": "Website",
+      "status": "Error de conexión",
+      "detail": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "source": "TeleOnce / Las Noticias",
+      "platform": "Website",
+      "status": "Error de conexión",
+      "detail": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "source": "El Nuevo Día",
+      "platform": "Website",
+      "status": "Error de conexión",
+      "detail": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "source": "Primera Hora",
+      "platform": "Website",
+      "status": "Error de conexión",
+      "detail": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "source": "El Vocero",
+      "platform": "Website",
+      "status": "Error de conexión",
+      "detail": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "source": "Metro Puerto Rico",
+      "platform": "Website",
+      "status": "Error de conexión",
+      "detail": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "source": "NotiCel",
+      "platform": "Website",
+      "status": "Error de conexión",
+      "detail": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "source": "NotiUno 630",
+      "platform": "Website",
+      "status": "Error de conexión",
+      "detail": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "source": "WKAQ 580",
+      "platform": "Website",
+      "status": "Error de conexión",
+      "detail": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "source": "Radio Isla 1320",
+      "platform": "Website",
+      "status": "Error de conexión",
+      "detail": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "source": "CyberNews",
+      "platform": "Website",
+      "status": "Error de conexión",
+      "detail": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "source": "Policía de Puerto Rico",
+      "platform": "Website",
+      "status": "Error de conexión",
+      "detail": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "source": "Manejo de Emergencias",
+      "platform": "Website",
+      "status": "Error de conexión",
+      "detail": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "source": "Servicio Nacional de Meteorología",
+      "platform": "Website",
+      "status": "Error de conexión",
+      "detail": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "source": "LUMA Energy",
+      "platform": "Website",
+      "status": "Error de conexión",
+      "detail": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "source": "AAA",
+      "platform": "Website",
+      "status": "Error de conexión",
+      "detail": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "source": "Red Sísmica de Puerto Rico",
+      "platform": "Website",
+      "status": "Error de conexión",
+      "detail": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "source": "La Fortaleza",
+      "platform": "Website",
+      "status": "Error de conexión",
+      "detail": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    }
+  ]
+}
