@@ -1,12 +1,61 @@
 {
-  "updated": "2026-12-26T18:31:35.314637+00:00",
-  "attempted": "2026-12-26T18:31:35.314637+00:00",
+  "updated": "2026-12-26T19:21:21.948609+00:00",
+  "attempted": "2026-12-26T19:21:21.948609+00:00",
   "posts": [
+    {
+      "title": "Por primera vez: Puerto Rico podría cerrar el año con menos de 300 casos nuevos de VIH/sida - El Nuevo Día",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaHFub1UtLTl4SXB1azVTcENQQUc2SUYyZVVGVHAyRWdIUGgwUmRMZzBCY2ZPd1lid0RTZFc5czBBdFRUY184RGV4SnI4SUoxam1uSDUtSjYxVUYwZGtCN1lwc2ZmUmxBMnZzWTZ5bkxpWi1qXzZnM1pfa05Nd0ZPTUs3SVZIZlpwbTZsYnhPYnluLWRaVUtlMUhxenphLVQyTWZVRTE3VFByUQ?oc=5",
+      "published": "2026-12-26T18:56:14+00:00",
+      "source": "El Nuevo Día",
+      "platform": "Website"
+    },
+    {
+      "title": "Sin generación temporal hasta 2028: LUMA Energy detalla obstáculos para las interconexiones a corto plazo - El Nuevo Día",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVDlwRksxZUVNa0xkMGt3b09lTmpmb2tpYnJYZ2RDTFdqcElQTUZ6Y2Ywc0gzTDVEVGhQODRTMExvQ0NEbGpfeFlJY0ladE1feEhEUThJWFM4RkZKLWNYWTRXb2dULTJDUndsLVVUZS1wV3piNlVtelJmZDFYT0tQTmZNa18zWXRiaGxjcmZoNWxaUGVGOTJXaWg5bHN5OGlFZUFycUhsZVlCYTExMHVmNmhiSWNnanVidm83R1ZuWWdvMTVHNVozeTdHVHlNcE1HejdCeV8zZWRLTUhXMGRQTWNVRWdkYWFiZ2JZ?oc=5",
+      "published": "2026-12-26T18:54:16+00:00",
+      "source": "El Nuevo Día",
+      "platform": "Website"
+    },
+    {
+      "title": "Ozuna abre nueva función en el Choliseo - Primera Hora",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR1dFbV8tc1hjLVkwOXBNeEZ5OF95RVU2aGliZ09meVVQWUdNV3ZJY2VOa2lGRkQ3WHZhWWNYTHpNbFAtOThYU3dZMEE5bEhsbDl6Q0ZMdkllaHl1VEVHcl9zMVFXWnRJUjV1X2xDd3pJbG5rakhxTy1FV3haNWlia3lqekRtRERlSjloTG5rZVBieThDOG5oOXRzLUsyZw?oc=5",
+      "published": "2026-12-26T18:53:43+00:00",
+      "source": "Primera Hora",
+      "platform": "Website"
+    },
+    {
+      "title": "Alemania y Luxemburgo donan ayuda a Paraguay ante estragos de El Niño - Metro Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVS1QY1ZRQTZRcTVqU3hFd2Z2QVBSMlV1bXp4TFZBU1Uza0k0OEZIcElXNG9rcndhX3BXT1JwX09OcUF1Njc3MmlQQnY5d0NrcFJZeW5ZNXl1MnhtNjRmSmttRnU4ckJTNVRkbEFUYkNvQk9VemFqa0M2OV9WRnJid1pSQXZtN1N5MUtRNlhsc2MtY0VIOENiTFRNSFVFaFdrVWtmME9kcUZrcjFwaHVEbw?oc=5",
+      "published": "2026-12-26T18:46:38+00:00",
+      "source": "Metro Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "Identifican a mujer ahogada en piscina de Ponce - Primera Hora",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOVM2djRhUDRpWDhmNG1VX3Z2Z20wenQ5SkgxY001WWtCUVJrakUtX2dCMDBQZmRPSk9ld2JlQkJJaHFBUXByNUJQVWxzQlJtU3lwTjB6cEtUa0NVTlpPa3lDcFM5ZDBtN1hOME9hd3V1MDJXTjFtaFJSem1OOEZUYVJadldFTWtmRFAzTEFmaU4xNnVJVmd4RVhKbkZGeVhjcGlpektDMUljcVFyWDFv?oc=5",
+      "published": "2026-12-26T18:22:18+00:00",
+      "source": "Primera Hora",
+      "platform": "Website"
+    },
     {
       "title": "Raphy Pina anuncia que será abuelo por primera vez - Metro Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY2FveHhvY1RPeGdGalAycHVKcFZCVXAxQmd0bHRycFdsQ0VDTHdXNlA0TVg2SmdaTnhaX2c1ZjF0VVdKSjZTVzBickJ5T0tGSDhZZWRocnhOaXlKVmNKREZ0RlpRdktvU2d6Sy1Od2RseUF2TjdFWGc0dndGUU95dUJQNHRWLWhCMjJzdlpiOUZSc0QyaFY3TXFIajUzbVNh?oc=5",
       "published": "2026-12-26T18:18:04+00:00",
       "source": "Metro Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "Alegan insultó a su pareja - NotiUno.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdWhsUkJyUTY2VnVQdDBSeWhoZy1pNm96S29JdEtfUUVCSFJzX1FETlVwS1Q1MjRRWWdrcmlfd2s2WmRRdzZPa3F5OGhyWGJHS0RVMjYwT2RGM213Zll1OENLVGVDa1FKWjlrWEtKOTNPLTdheEZhXzV3cUZ3MG1XSEt6amlHMi1QaXk0ZGdJZ2U1R19QS2pjWU9NQ3EzZm9CeFJXeEUtSTAzOEQ0?oc=5",
+      "published": "2026-12-26T18:08:00+00:00",
+      "source": "NotiUno 630",
+      "platform": "Website"
+    },
+    {
+      "title": "Otra tragedia por comida: al menos 20 mujeres mueren en nueva estampida en Nigeria - Primera Hora",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT1B5Z1lqTVJwNFBKdUdsdThTekVKZFBZLWFKbzlPWlpUeTQ3eHAxYzgwMkVKY2pFVkNkckxYWU5GQVNSd2JXQmNYNmJXSnNIVS0zb3BOZF9UaURXVmt4MEZ5UkVkMHJrb3JCakZXdU5OUjVITURaVEVoaHlHZC0xbG9JZkVjNHJ2Tm1JdjNLaFNzbmVUMFdvYXVFdXNxRHRCWnl5UkNYUzVjbWtKby1QMWtjSVhXNXduYjRoejVwaDk3bVN4UFV3d0lfdw?oc=5",
+      "published": "2026-12-26T18:05:30+00:00",
+      "source": "Primera Hora",
       "platform": "Website"
     },
     {
@@ -17,10 +66,24 @@
       "platform": "Website"
     },
     {
+      "title": "Cae en Florida otro empresario relacionado con los negocios de Alex Saab en Venezuela - Primera Hora",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeGV0bFJ5RkNTTS1lUXZ0Y0lQR3N3Y1dIUjBET2JReVpxVVBEQk1Cc1FibGsySndIcGNFOUhpaE03ZWhhaGFuamlKbWxGVE8wOW9pOEZMRnVzY04zUWhuYWhKeVZCQXZNVGlEYlM3a1BHSDBWWlBydmhQdlVjNElBbHNaSFVpQ3BFWlU1ZXp6azNSMmNCd2J1TUpwWXl1VFE0QTdfcHpOaXNwZDY2SkVjU011YzJ3UjJSLWI4SmlpYlpPQXF3SUMycEhPUFFUZ3BM?oc=5",
+      "published": "2026-12-26T17:55:40+00:00",
+      "source": "Primera Hora",
+      "platform": "Website"
+    },
+    {
       "title": "Caduca aviso y advertencia de inundaciones para múltiples municipios - El Nuevo Día",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONV9jdHRsNTZYeHZNenNfZlVZbEVFMTQycVkyNDNBMlE4dnU4b2tfX20wdW9JRzdzOThjbzYxaTlPcUxnR1k4eW9MVTlsaU5qZFAxX0h3djZOcmxYV0VkNV80RXVfbGRFcVlWNko4NWNvYXR5ODBOMVMwSmsxd1RRaTA1UndFZTY1bGdTWUNhaWwtSS1KYzl5SXRjU2R5NnZUajlzVzI1TFp6MXNzU0hrZF9lNEVGUUZEWFFyVkJB?oc=5",
       "published": "2026-12-26T17:45:58+00:00",
       "source": "El Nuevo Día",
+      "platform": "Website"
+    },
+    {
+      "title": "El éxito navideño de George Michael rompe récords a 10 años de su muerte - Primera Hora",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMGNsWkcwUGl5Slh3LWxBWkNSYWNBb1V0aXJ0TW9HRlZuaWl2LUd6N3ZaQkJlUXBybjVrei1EaFg2NEUyWkNnMlk0N2h0TFVic3dJZFNWU3RCbm96WTVBLWJFZXJNX3RrdlVjZElzMEJZNE9mLWU2ZE9jVGFpVERocDhwSmNISlM3Z2lrbmN6a1ZaZ080cGZZd1l4UWZQYzV6c1lMY1A4UXdYamk0bm12VTBiQ0ROcnFFMVQwUmlzc1ZvaGZaNElzdVp3?oc=5",
+      "published": "2026-12-26T17:40:29+00:00",
+      "source": "Primera Hora",
       "platform": "Website"
     },
     {
@@ -42,6 +105,20 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVHltelh6NXBhTUd1ekZIVUNKdy1yZnN1ZUVxdFFyNFJkQlNVZkdiQnU3R1NPOWR4bXBOOWZEbXdybFlqZnhueUMxTHlLR3d4TlRvOGpwRDRyYXNBQ2Q4MkkyUll4enFGdDl0cXQwVnlyaWlRd1UtSjVlazMxQkF0UnZjRzczVnhvc29vVXNDa29xWjlNQnpJT045LS1NMk1jRURJUTdTT25iZw?oc=5",
       "published": "2026-12-26T17:29:00+00:00",
       "source": "NotiCel",
+      "platform": "Website"
+    },
+    {
+      "title": "Aviones militares estadounidenses llegan a Florida mientras Trump evalúa posibles acciones contra Cuba - El Vocero de Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPWGJUcEMzTnNya3p3ampDMTJuSG01LXpEU29feTU0T3d3TjI1eTNQYUlDOUp2ZmdyTGpXMDd4R01wRHM2XzdncFBHQ0xMc004QVJDcjFKZERxWldwQVY1aHY0X3p4Y1EtN2pYTGpRckF2eXMxMi1jWjlRVktNSTRGVEFrZXpYSGJTQmc3bmxKNmJSTk5WTVItQTdSaWgyeS1NTEkwZ29nVEd6YUhzN2ZURmxBWU8wa1hTVG9DRFg2ejEwWnp5aW1pWEhhOGlwSGZwZGpGWWZvN2NJbGNqSDlLRHpKQXlucW5ZcDItcTlMUklUZk92dnB0ZGhYR1ZfLW5OZ1RIYUkzUG8yM2FtdlJNTlNqTmRQbGfSAZwCQVVfeXFMTndVZEVSeG8tcEZYMzJtVzUtR0R0TzZhVVBIcGo2MjBTVC05R1VycEUtclBlVkFuSG5DLU1lN0xxVnVPUzhEVnpiUThRUGM0LTFWSmpEbG1reUZXRVgyTzh4LWZSTU1RUjEzODlVU0k2amUxUWRodEFSVUg4VmpvZXk5WldyWkZnSTRmYnFzNy15c3dIRmdycUQzbWhVNDY2X3FubV9rUF9GR2hpTTBDUm9TUWV0eVl0aHp6M292YkJEM1ZncGdLbEU0d19EbmkyRzVWckFRQ3hRb0kzYm40Z3kzU0hLMTVNZ0FJaHpRdkdsT1VPWHYzM1pqN19wOVljdHMwR0d6U0V3VHh4dUMwVV9pOUlsSVJ2VVd3OTA?oc=5",
+      "published": "2026-12-26T17:24:00+00:00",
+      "source": "El Vocero",
+      "platform": "Website"
+    },
+    {
+      "title": "Cancelan presentación de Manny Manuel en Gran Canaria - Primera Hora",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNERxWk9MOS1CTHR1ckFYdldMbU5vSE42X1pXZ29icDZyeFZiX3UtenVTa2ludHRYM1RsNG0wSlNhS1FaUmlnMEgzd3hFbVZJdUMwSkxVRUdXYVE4ZEJkQnREdldYVlFKcGR3MlNGR1ZpTWNmWlpXbV9zWlhGWlBpa3hlOHZpcDZKRjNnc09uU2FOTFEyeXZqUzAzSUpLbWJ4SVk0Nzg2MXc2ZXVqdGkzZ1Q1Qmk?oc=5",
+      "published": "2026-12-26T17:20:53+00:00",
+      "source": "Primera Hora",
       "platform": "Website"
     },
     {
@@ -80,6 +157,13 @@
       "platform": "Website"
     },
     {
+      "title": "LUMA dice que el 95.68% de sus clientes tiene luz - Metro Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMG9GY0VRY2haRVp0OTF0OUZGNWV2eTNZNnZyRmtHZ29xaEpadlBEVFVoRjJ5VmkyQ0J2S242bTdTb3hPbWNJUExlVVRYS3ZIVEdWVEZjcmpMZWp4OW9aN0ZuYUZnR3d0Xy0wMVBYb0ttWWs0RnIyUHNVVWE4dTFfWXA0cmRkSnE1LXVYZ3ZDOTBIWWJw?oc=5",
+      "published": "2026-12-26T17:03:45+00:00",
+      "source": "Metro Puerto Rico",
+      "platform": "Website"
+    },
+    {
       "title": "El Niño golpea a Latinoamérica con inundaciones, sequías y temperaturas récord - Metro Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjhnendsbk9jS211cEg2eV9rQXJiVHYwcmdyaWpDYmFiY1lxSXNsTThXVU9uMm16c2VINTZDdGZJb1BmcW1fcmlFQktRWDV0djM5eVNHQmRJRzNOSmE2T205X1pnbGdpUkFUUzg4TlhPQVN1NktXM2JNWXIxWWVVMXFNWnhpQ2NoWk9lX3NBMkdhaWFYc0xGQmlESlRkVkktbG5MeFZXa0M3OFNzaWR3a1BJM0Y1R2NqUXA0?oc=5",
       "published": "2026-12-26T17:02:37+00:00",
@@ -96,6 +180,13 @@
     {
       "title": "Reportan accidente fatal con persona pillada en Aguadilla - Telemundo Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOUJiaDJsVWp0enpQQ0hKUDRFVFVFM0hXUlNnZHZkR05iY3RSeFFZSjA0UTJ5dC1kelp2Y2tfUTZ0YVc0NlFlbTNMRUR1R3U5dU9oTEhDNG1zZ0s3ZnpkMFdzeU44VnZwR0U3WXJmdHN3Ty1fakpqSHd2Zi1MYXA1SEN6TWEyai1HdXg4Y3MtSzZZTEJuRHk0cms1bzRYaXRiUVVIUkV2NTl0aE56U1JKMGNYTE80QdIBvgFBVV95cUxNdU14Z0EtYVZHY0Z5RVJ3cTRHRS1GNXhPMGZ0cDJ3TUU3U1lfd0tiWFNwcjBKYXNJWVJ2ZVZlR0tCSTNUak1vQm5Fc3hpeU9CRGhZc3FwZklIUTRYczBDTklLbHVYLTN3RUFNR1oyTFJFZDMtd1B1NVBxeElsUWt2d1E4bWZTRXE2NHBGWEs3R3VDNUZWbTNwbHVZU05pYnN3bTVwczF1UTZvTHFHdXdZVk5MQkJwYURBNmsxVy13?oc=5",
+      "published": "2026-12-26T16:53:48+00:00",
+      "source": "Telemundo Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "Reportan accidente fatal con persona pillada en Aguadilla - Telemundo Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOUJiaDJsVWp0enpQQ0hKUDRFVFVFM0hXUlNnZHZkR05iY3RSeFFZSjA0UTJ5dC1kelp2Y2tfUTZ0YVc0NlFlbTNMRUR1R3U5dU9oTEhDNG1zZ0s3ZnpkMFdzeU44VnZwR0U3WXJmdHN3Ty1fakpqSHd2Zi1MYXA1SEN6TWEyai1HdXg4Y3MtSzZZTEJuRHk0cms1bzRYaXRiUVVIUkV2NTl0aE56U1JKMGNYTE80QQ?oc=5",
       "published": "2026-12-26T16:53:48+00:00",
       "source": "Telemundo Puerto Rico",
       "platform": "Website"
@@ -136,13 +227,6 @@
       "platform": "Website"
     },
     {
-      "title": "LUMA dice que el 95.68% de sus clientes tiene luz - Metro Puerto Rico",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMG9GY0VRY2haRVp0OTF0OUZGNWV2eTNZNnZyRmtHZ29xaEpadlBEVFVoRjJ5VmkyQ0J2S242bTdTb3hPbWNJUExlVVRYS3ZIVEdWVEZjcmpMZWp4OW9aN0ZuYUZnR3d0Xy0wMVBYb0ttWWs0RnIyUHNVVWE4dTFfWXA0cmRkSnE1LXVYZ3ZDOTBIWWJw?oc=5",
-      "published": "2026-12-26T16:16:58+00:00",
-      "source": "Metro Puerto Rico",
-      "platform": "Website"
-    },
-    {
       "title": "Hilary Swank da a luz a su tercer hijo a los 52 años - Primera Hora",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSXNXYmJubWU1Wld0blVmTE5SRG1kcTFfZWFFc2JQUHR5OC1mY0dlRWhmdlVQR2Zkc0QzbF82ZkY5NVVMSXc5T0VPLW0wRG9RRkV4WEpuWjlaN1JnaXg5eHVnQ180TElMV1ZiM2FkUWI5TGVCVjB5MVJWTUhtcGdwT2k2RXRCa1RILXZhbUNBNkhwWWVla3E5bTUtTkJhaFByMkhrY25ONzFPbGpxeWNzRTlQQQ?oc=5",
       "published": "2026-12-26T16:14:38+00:00",
@@ -154,20 +238,6 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNTczNGFEOUxkZnctMFM0MWlkYTdkT0hWZlNWS3NacDJCa3cxQlZ2MGR4emhhcFdKeXNZcGlvalYtWXZUVnVMU2RrU2dnMHlVajQyRl9YYkR4MDhXX3lySmVxcENIeXEzRmpEdHJlcERjTGc3Ri04UEFRNFl4WnZ0bGZkWHpneXJjM2s2R0RBQ2gxM0tpZ3ZFejJTMkptWU05SnBQQWxEUVNtODktbzVUT0V3c1NhcWRBNmpKemYwRFU1Zkcxbk9VS3doS212QkdkcnVz?oc=5",
       "published": "2026-12-26T15:55:00+00:00",
       "source": "NotiUno 630",
-      "platform": "Website"
-    },
-    {
-      "title": "Por primera vez: Puerto Rico podría cerrar el año con menos de 300 casos nuevos de VIH/sida - El Nuevo Día",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaHFub1UtLTl4SXB1azVTcENQQUc2SUYyZVVGVHAyRWdIUGgwUmRMZzBCY2ZPd1lid0RTZFc5czBBdFRUY184RGV4SnI4SUoxam1uSDUtSjYxVUYwZGtCN1lwc2ZmUmxBMnZzWTZ5bkxpWi1qXzZnM1pfa05Nd0ZPTUs3SVZIZlpwbTZsYnhPYnluLWRaVUtlMUhxenphLVQyTWZVRTE3VFByUQ?oc=5",
-      "published": "2026-12-26T15:53:45+00:00",
-      "source": "El Nuevo Día",
-      "platform": "Website"
-    },
-    {
-      "title": "Sin generación temporal hasta 2028: LUMA Energy detalla obstáculos para las interconexiones a corto plazo - El Nuevo Día",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVDlwRksxZUVNa0xkMGt3b09lTmpmb2tpYnJYZ2RDTFdqcElQTUZ6Y2Ywc0gzTDVEVGhQODRTMExvQ0NEbGpfeFlJY0ladE1feEhEUThJWFM4RkZKLWNYWTRXb2dULTJDUndsLVVUZS1wV3piNlVtelJmZDFYT0tQTmZNa18zWXRiaGxjcmZoNWxaUGVGOTJXaWg5bHN5OGlFZUFycUhsZVlCYTExMHVmNmhiSWNnanVidm83R1ZuWWdvMTVHNVozeTdHVHlNcE1HejdCeV8zZWRLTUhXMGRQTWNVRWdkYWFiZ2JZ?oc=5",
-      "published": "2026-12-26T15:51:42+00:00",
-      "source": "El Nuevo Día",
       "platform": "Website"
     },
     {
@@ -264,6 +334,13 @@
     {
       "title": "Avistan un buque de guerra de Estados Unidos frente a la costa de Cuba - NotiCel",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZl9wUHVKMzdCQ295aVpTSUdpTVFPN2M2X29HOHE4UGlYd1AxY0dRUmltOHZrRFA3bFZsRHF6SHlXdWwzT0txQ0xlMlVCQ0l2a29mVHV2azVDSXpBOGZXTGdRdER5ZXM1YVdKMG43bHFiYm9WcXJYMTRhanVVeTdUemZTUElUVUJ5UXAxcXI1N2FPRGlNb3RDMTRveDdYY0ZmV2pEUUtIR1FBNEd6WUE?oc=5",
+      "published": "2026-12-26T14:59:00+00:00",
+      "source": "NotiCel",
+      "platform": "Website"
+    },
+    {
+      "title": "Avistan un buque de guerra de Estados Unidos frente a la costa de Cuba - NotiCel",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNczlpQjZyT3d3ZnoxWUtuYXlSWmdfbGlpXzdiVEJIUTVGdHRPbk5aRWxtUXdUSXEyTHpEV29jUjFIRlpQWXF2M3NZN1J5MGd4ZFY3c0tVdGJXOS1wRENjMjg4R2Vkc2tnbnUtWVdZQjdpbF9pR2N6NFZWcE9tUzRWZFdFMkF4TmxSMktkZVZFOUNPTEFWa3NuLXN2SkprTWlDQnNGcmhmTl9jblFnN1dUUVhpa211Zw?oc=5",
       "published": "2026-12-26T14:59:00+00:00",
       "source": "NotiCel",
       "platform": "Website"
@@ -416,6 +493,13 @@
       "platform": "Website"
     },
     {
+      "title": "¿Cuándo se debe quitar el árbol de Navidad? Esto dice la tradición católica. - Metro Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcDN5LUkybnZVMlFlMzh1ejVZOEVUSDFPeXBCRnI3emtBSW1WaVFRejB2dmxzWVN6NDF4S2RkTWFvTW44Q0FmWmNadDU1R0VqcFd5b2c4V1l0Y09BTG9kbFBZcWpkamhfaTRsX3ZRNGE4Y1Z6TklGN1dRbTRIZkdFODgzUHpKSFVrMm40WUx0WVRxTHVEY0NoczZnLXZXUU1FU3J2X0ZteEhQVDUzdy0tZkZ5a2ZoMzAtX2c?oc=5",
+      "published": "2026-12-26T13:58:45+00:00",
+      "source": "Metro Puerto Rico",
+      "platform": "Website"
+    },
+    {
       "title": "Al menos trece muertos por incendio en residencia de ancianos al sur de Brasil - Metro Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWjZyMFFWcGdmazMyX2ZvTmZWY0JHdXY0Vmp4alFiZ1RrTF9yeGpnTURfZjFYNlBRZC1nb0NfQnkyYUU5WEhzRlBaZ1ZHYTBhbzdWTTZ6clhJTExJVXN2NXJSZ0dFTU43dWVlcng3SzVGLW5DRzk2MHpNY05JTHJRZ0R2N2tsb2VhTTJiZnhuNi0tb3pLMnhGYjRfMElQQ0tKTF9rdnlHdFE4YlA5V21uQnR3YW0xVFF0Q2MzOQ?oc=5",
       "published": "2026-12-26T13:58:03+00:00",
@@ -458,6 +542,13 @@
       "platform": "Website"
     },
     {
+      "title": "Se tumban dinero y cigarrillos de farmacia en Carolina - Telemundo Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdzBQcmhzckFNZWhjRHVic1hiOU04WjRUc1dkNmFKV1Z2ZEMxbFpoR3ZybjVISW95UnAxeFc3Z1VfMVJOcjlHNTB6SzlDZ21ad1pQV2ZIeDZjb005Wm5ybWpEUUNtV3NBQ3RMZm9oVUdJc2c5M2VwRWpsczFSZTdPV0FsMVJvbFpWR2xTWXZBSk5PRm1NbFV0VnRwUnJ4Y0VyOWdjWXVRSmo3c3Y0MWJjc0dB0gG6AUFVX3lxTE5zZUg1UTJzVlFhWXY1bEZpNTViMFFKN0llN20tNzAzUlktaFBvMi1xRWgzZm1CMW1qOFFaMFQ3NXlremNPRnJtbXVTX0c0MUNYeWpYMWFQMXA2WlUzcVVpbDhsMTJSWU9FajF2bWFnb0RKY3pNMTlaM08zVkllcW5aUnYyUFcxUHJuZVZPWFI4T05IU3ZHSVByZjdta0Z5aW1pMTF0ek54djlCd2Z6cUdvYWwzUUc0a0Z2QQ?oc=5",
+      "published": "2026-12-26T13:37:49+00:00",
+      "source": "Telemundo Puerto Rico",
+      "platform": "Website"
+    },
+    {
       "title": "Llueven apagones en Cuba en medio de la presión de USA - Metro Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUnZzMVNOV0lrOFBSZHdBcmw2d0ZhM2stUG80cjNUSU5IQ2NmQjhEemlOWndzbzNYcmV2UHRuTTVmVXI5Mk1Gdkk5SVp6M1NfR1k1bWpIb1l0Z1NCNTAyemZrZWN6WDBhb3RQZUdkVFhEUklDZzl3ckhwOU5mcHU1OVBEUXBSTjY1cWgyTEFrWXJ0bkpFdzNReUMwNDc?oc=5",
       "published": "2026-12-26T13:37:29+00:00",
@@ -475,6 +566,13 @@
       "title": "Bajo amenaza: roban más de $2,700 en farmacia en Navidad - El Vocero de Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLWF6SHc3dHp3X3RXdHp4UDlXRlp4OVBCVXlyanRJdzI0RU03ZGdtelpBZld4SVVjMjc3Tzg1ZE9DTm9DSmZSbjVfU09SaTRTUlRTT3FUWlNJbHU3em9fZ09uSFBlRm43VnF1bU9iN2dkWVlRQ0h6YmlqZy1CV1cyX3RuVGQ3UkJxQWhwSU9WWUN0d21uaUE2Qi1aZmRmeThjR0dIVGJzcm9zazNPTEpOeXNXLXdoU2dBZ0MzTEhtTkl0OUpSVXQ2NGlDUTgyTUtFSUJQeTdPc0bSAd4BQVVfeXFMTVdib2VvX2tzYk5udHd3eWFfWkJRZlRNaE5pV0JQbHEzME51eWFLTG85cnR2cG80aUwwOGwtOW80MTE0TF9XNjBaZ1hjcXo4NFlmS1hqb1dJSjUxV3Rub21iYy1EZGt6dzh6TkluVXkxWmhXZl8yd2otR2huWXd2VVczMFR5d2M3Z2RrTVI0eWxKbE5sZFVvNzRER2hHSm1fdjNYMkNFUmhWMkx6YmFnUHZ0VXFlR0M0QURlM0dJR3QwMVFGcnpZRFVDMXZneUt1eUNHVU9hcEtyRVlOTTBB?oc=5",
       "published": "2026-12-26T13:35:00+00:00",
+      "source": "El Vocero",
+      "platform": "Website"
+    },
+    {
+      "title": "Dueña de Tampa Electric adquiriría el 50% de LUMA Energy - El Vocero de Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMjVTYmlrQW5mbGl2ZWVJUno5UmU3bWFzVzlOQ0FEM0FlazFVSldNVjVPcUJObVE0V3BrZC1VcFZtSnc2Uk8zdFNuVHVybnVMQ2pXdEw4S1BkTVYzQlZEWnl6aG9FZ3BsQ2ZpN1lmeDB3WGk4TjdOYTN0OXRDQXZuaXByeEEyRTBDMW0wVlo2bmF2WUtJN2dJN2RJSGNGLXJsZHd6TE0yV2tzYW5tOUpqZVBRa1hFblk5TXE2enZ6UkpSSkVwekFuLUFidkVqbTlnNDRuX1c2Q0LSAd4BQVVfeXFMTUlPcjdNM0VjSnNVdWN1bkJab3Y0em5DUUtMbTJYczdsY29wSGxYQVNYUml5RjlNa29EeTBsTGtpakZKaC1vSm5LbFJRdEtmdmFtTlNadjROSXd3VlFuNzVEQWFjbTN3SWlZaUxnLTNSdUpfX28tMkNyVWhQX0laRDROSjVlMnhFOGVyaG1UX0ZKQlF0MGZVbmpDUkkwRW41YWR4dDVvZG1WMXE3anU2S0xjUVVSQXVsNE9PenN2bmV1dzEwVmQwWS1PX3Q2emM0T1lIY3FOUksyek1CcDhB?oc=5",
+      "published": "2026-12-26T13:31:00+00:00",
       "source": "El Vocero",
       "platform": "Website"
     },
@@ -640,6 +738,13 @@
       "platform": "Website"
     },
     {
+      "title": "LeBron y Bronny James protagonizan el primer duelo padre-hijo en la historia de la NBA - Telemundo Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLVBKVFc0c3U3M3JyTDFmT3NucWxwaEhfdEZzX1ljSXFqUy1VQzFxSmdIY3dia2xfek55VzFrMXRIZzUtY3FHN1NBdXJCMjlVWEhmRGNyT0owc3lUT2lFR2tHWnQtZkZwaUNueE8yRnQzWVc5Z3RDdUVwQVV0TXVZTi1obmRwMW5qWE9MR2pENHIyb3hQaVgzT2JKVzFncXFxTWRqTi13bjZNUHNSb3FtSnp1dHBoaEx5QUxmVHJHTGlBS1JTMDhWbHN4ODBETFXSAdcBQVVfeXFMTTRMTXRzdXRneW9PREJNcDJfVnFieUptWFRLS2tpVjVTdGNKemlyVEFBeExjVVhoQV9mSU4zWFVpUzA2SmZMbVFzb1d0ZlROQUVoWDV3Uk9mbW1rQjZOeE5DWWdvWGFpY1VhODJNNV9mQ293MFM1TWpKODNZRmlIZWVxS01xQmVuNEo5OGtEdzNFM2o0dE42WlNFall4VUpPeFpNdW9JZllIdU8zWGJhTS00VE03Zkx5TzJEMnNoaUFsZUV1bTJ1YmdDQi1DcTRUbnVKN2EzTzQ?oc=5",
+      "published": "2026-12-26T12:27:29+00:00",
+      "source": "Telemundo Puerto Rico",
+      "platform": "Website"
+    },
+    {
       "title": "Salga de la playa: oleaje peligroso y lluvias este fin de semana - Metro Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd2wzM3phQlh5RERZZWRqRW1ucEhkUFh0UU9aemJha1pwUUdvN3EtTFZMYUVQeFhpTG5KODFyaTYwRzk1ZUxwcWVKS0FMRFJmM3NpUVY3Y2xmeEszbXJvMW5Ob3BTeW5HUmtBeEpQOGVfNEdkY1dBZzU0d2l5MS1OQ1A1SGlyUG1MOEoxVFoyeFZ1UHlzcEpfSFhjellOMmFtd3RyQ0xySEo?oc=5",
       "published": "2026-12-26T12:27:28+00:00",
@@ -693,6 +798,13 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZFNJbEhEZW1WZk5vVTdYaHhrSlM4dDJNaFhlcTlaYi1NZUN6VTQwVzZuRHJDY0ZXb0VWM3U1dlRidXdQdkdjQkp2LUQ4Q1lSZzlaYWFveU54cnpCaHM0cjZ4MzA3UTFBajFKVl9lYm9oSHZMMzc5VzNXVlprZk8xNjV5eHRaM2J4TzVQWEFtaGxvd29heUNqZGNmbWVEdWl2TnE5MVdBNzVIc2toX3JmMmlmZFl5M3BmZTdQcG9fWdIBxwFBVV95cUxNZW1BUXlpSjllVlhRbDBWZmpDRHZUX3BfUjZEUExhaVZLRzVSLW5ITXFZUU5NcEp6Y0lLcFNWZXhzeC1wVnVGWWJ5cE8wS2xiMmx6M0FWZ2pTZl84LVZCMjNUZkY2QXlfQzhBTUZ5NGJDZUlTSnBpcjhZUWdVUmVjRzJBcEFEcnktMWhmNHpIZ1d1cTkzVmRiS0JIWFBBX3hmY09SZ2c4WGEwbnNyM2EwLU1HSlN5VGhxMFFCcDc3VEVrZUw1eXU0?oc=5",
       "published": "2026-12-26T12:12:14+00:00",
       "source": "Telemundo Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "Autora de “Harry Potter” sale a defender al nuevo Snape tras ola de críticas - Primera Hora",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOHp2V3M3VVlYX01KYjZuLWdxVk9uU05zdW83YjN4Qzl2Z0IyNXhoYldTQ3pDVTAxZ0ZUZ3pNQWw1dVEtTlB2M3h4c0QwQk5FNlV0SHdIZlF6aXg1RmNFaDRFbHhwbWEtTWJ1ZnBfcXZNVi12VGdBOFdzaE9CenVQZnFmZEp0bHRVVURzeDIxZUtmbHd0VFFHa2Y0TzdhN3dTOUhZYVQtV2Q3cjc1ZnJkQ3h0NmtpcGh1Z2haYjVjLVUwS25LYlAxdUNiWW84QQ?oc=5",
+      "published": "2026-12-26T12:02:17+00:00",
+      "source": "Primera Hora",
       "platform": "Website"
     },
     {
@@ -1025,6 +1137,13 @@
       "platform": "Website"
     },
     {
+      "title": "Opinión | Entre el jolgorio y la nostalgia - El Nuevo Día",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcHc4TmhyM3lHYmZaeGxGenpMU1JfRHdDQmJJRGxHVzJTZ0NzSmZjc1M1UmR4Vk12dy05RUtnbVIzei1tOEFuNHJla0lwNjFNMTFYTHhGMjBieldkRThLV0FCTUpzTDFEd0VxZjc0V0lISGxOOFRWR1ZlOGFqZzMtWWx5bnM2NDZUUmEw?oc=5",
+      "published": "2026-12-25T23:00:00+00:00",
+      "source": "El Nuevo Día",
+      "platform": "Website"
+    },
+    {
       "title": "Quebec prohíbe la exhibición de menorás en edificios municipales - NotiCel",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQzBjZTEtQlB1RFBJamFsUG9HM0lsaGh1Y1NwVHdsTEtlSVRjWjdBS0c0alhqeWgzYU1XT1BSMGxTaHRvbmJyZlNiMmdfMlJDMHZTdUdOR3Z2bS1MUHFlREl4UFUtYzBGT25TS2VjemFVYmZtV3FucFpVZXFPaUhsaUJscG9GVmFZTWk1MjJqcFduVDQwdzVpMEZ1TTRzQUo5ekdEaHFmQ25jZ2M1SUE?oc=5",
       "published": "2026-12-25T22:54:00+00:00",
@@ -1111,6 +1230,13 @@
     {
       "title": "Turista muere atropellada mientras practicaba ciclismo en Vega Baja - Telemundo Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTkJ3TkZhdjd3c1VQeENNNXE5TmVXWjVUcXg3dnNFbVAtSExscEtwYTdTUkhSaVpTcXgxa1lTY1FIdFV3N1d2czl2X1R2eEt1Q2dkRmJnWWRWdmk0RE5CSnVHclB1SlRMaVBNM2txRDYxTzZxN2RxZlNaTDZoS1VNem9IbXhPMTRVVXdvaDkxRXJremhlamZLNGd2QUhyUnZ2VlVXU0tFa194TFVSNkU5VGQxVW1wSmvSAb8BQVVfeXFMUG1BMEtGYXFoRW1lMEhKQkdjaHQybDVoZE00a19uYTdzMXQyUEpPUEgzTW1fUXQ5WmljVkJ0MkpkSEh6eXpFUTdISW5zWjdIZ0FZa2FXUmgwdGU0bFBER01fMnh2ckViMmZkd2tkM2ZCVU5sNml1Z2R0SVA2QmJKcU45MHdEYkR5X25JS0lGUzNiR011ZDFDMUI3d09wSlVRQnJDemVzbW1sQkpGOTl6RlVvd1N1Q0o3Unc2cTJ6Rnc?oc=5",
+      "published": "2026-12-25T22:06:22+00:00",
+      "source": "Telemundo Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "Identifican a turista que murió atropellada mientras corría bicicleta - Telemundo Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVS1mczAzam1UeXdObjByN0QxSU04bVEzeWljeWE2emx2eDJKTndBa3c2Q0kxRGd1QTNoQ0wxRS1LZ2t1VmhUb1JlaGxiOUtfaUlsYU9tay1TeWd1QkdubEJQeXVzWFM5MG1UdnVGMmZ3UGlkZ0xNLWVSZW15eVNmVjVkQVllRnU4VGRpNVRuNEVOX01wMjV4bjNFbnRlVW4xODBJM3ktX3Y0bjBqMGxhckp3VkVXdlMtT2J2SDNhSVRKb3lQVnfSAc4BQVVfeXFMTXBJWkVkX09LZjI5LVpZNk9vazRPcGwxMmhWZHp3QTFBUE1MV0JMWXNDbnA3TE9Odm9vLUZMNmo3eUdGU1BnT2VBR3FFWVFWNTJXLUdqblkyYkh5aGpmV09nRDdGeWU4MGRmekw5dW5Qdk83OGJYc3VMU2NVejMxMGZIcUdqalV1aWpLWExCcm95NWRZaDZBRUhOVjNEdEJKOV9EOW5uY1lUcy1qaUpEOV96WnY1MTBGb3BYVnBTNmZmSHQ3UWtaV0hkYl85dFE?oc=5",
       "published": "2026-12-25T22:06:22+00:00",
       "source": "Telemundo Puerto Rico",
       "platform": "Website"
@@ -1365,6 +1491,13 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQV1U4ek9iVG1pQ2cweHhtTVpNenNfWDRNSkVFOVpXUy1EdnZIR1B4SDdoaW5sak40UVNXdzFkYzdXSU5XWHNfNE9zV2RpZmlQcHo0ekJBR2hLSUs0UkN2MDNHUkhsUGNiUXBqdWZ3Q2p0YnZuU0lkNHFjWWVNRmRzSGdJRm9yMnlqck9wOTdzOXRZa2Z1MTk5Q2tIQTE0dEJjb2JiTUtOd3QweUwxdldGS29NdnV6cS15TTBuN21yTjhXaTh4QlJZcnphU3Q2QXFHWmtF?oc=5",
       "published": "2026-12-25T19:26:34+00:00",
       "source": "Primera Hora",
+      "platform": "Website"
+    },
+    {
+      "title": "“Dale Play a lo Bueno”: la campaña que invita a multiplicar las buenas acciones en Puerto Rico - El Nuevo Día",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNT2g4cU96R0ZEb09hR1VramdXZXc3aFF2SmwzcEs5NlF5SHN0TlVBQ0RmbjJKdkpub0ZVRGVSSllwYzFLZG1Fem0yaXBMZEl5bUlxYmFfSjRGd01LSDZwaGhYdnpGczh1Q0dKYmh6X0NiVTVxbi12aDlSTGxPQXBSR21nbkZFSm1iQVBXR015MldTcG1lN0M2a2lfaUQ3THNsLURaVDF1UXF1d283bENsNXBGemsyWlRISjZPNm02ZW1yZDlRZTZXeFREN2xSRlh1QUEtMXZrREU0dw?oc=5",
+      "published": "2026-12-25T19:24:00+00:00",
+      "source": "El Nuevo Día",
       "platform": "Website"
     },
     {
@@ -3125,6 +3258,13 @@
       "platform": "Website"
     },
     {
+      "title": "¡Se llevan su pedazo! Repletas las lechoneras en Guavate - Telemundo Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaGZLS2tpbWlwMmFKLXp1Z0RKQ3dtMEJxZnd0eUQ0bVZlNnJPcWVpRG90RjF2TmNGQkVUOFhFSFd1dXJaaE9CS01VeVE5VE8ydDFuWDhpOE9lZVBpdDVDWlZRQTJtNVJzOEkwQkFSQUxFVGppMUpEMEhERFJrNDNiWE00eHpYNFZNYzNLQ3hObkdUdGpWVjRDNml6d2V3aWFiV1ExZ3B4cWFDZ2FvdkNxY044Y3djMmExODY00gHDAUFVX3lxTFA1LTc3M0dwU2RvdnNlWDRlTGljTTdnUEpZR3hsTVBoUzVDLWxPVFEydDM4d044QURWV0JBT1h1UWZmdXdBYTNTWVJET3hqUGJuRk0xb1VseGdPVGNKRTZqeVRGUHNQTDZfVDZIb09WUDd3MTdUQ0xheXpzS282TDFUYWh6aWJKNDRsU0NicXVkbW00N1JoX28ybDc5Uk5OakxaWHBHNmZXMW8xUjgtTHdudW9SemxFTUdzbFh0UmNIZldRbw?oc=5",
+      "published": "2026-12-24T21:28:03+00:00",
+      "source": "Telemundo Puerto Rico",
+      "platform": "Website"
+    },
+    {
       "title": "Miles de viajeros estancados: así se ven los aeropuertos de Estados Unidos en la Nochebuena - El Nuevo Día",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQ3ExcmdLeUVQNXZtT1ZjQ3h1Zmx4OW82SHBNWFNuOE9HR3EyaW0ybUJ6WGN6ZjhxSDRlVV9INnpjR3FpaGw2aG1jTmhmUGZ6anZrbGhVNjZLSzdGbFR4MEdydWVrRnBJMmszZlVXTVBkR1RqcmxwSXRmejJEbi1fMURRZkZRdHFVNVNicVpGN25aWnpLY3BPLUJpczV5blVneEl0UTZBSGI3bWY1UXV5enpISGxnUVRMajdKUEJBUmlsX1BDQmJLT3VfV2hxcUFHa1IxWlFRbVl2c1NCbXNWRFhLU3VaWnhYOWRB?oc=5",
       "published": "2026-12-24T21:28:00+00:00",
@@ -3325,6 +3465,13 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMHVtLXpVLVdKSnBTcmtGdlFhVG4yeHB5RG1QWUZFeUl2bDFib2s0QmpQTVVocVRUbFJ0LU9aOEtOeC1ESzZGbGZtYllXVWZsLUpJd1NhTnhpU2FnMTZ6UGJURjFqVUxyeEZJVDBqc095cU1fQkVJVm5JU2xEeDV2V21USmpVbHB3c08wMjlRdVFvSDlvX3VJUVJEUFpIbERsSkR3ZkdsX1ZKRm4yMEY5U1VnRFhyWXd00gHAAUFVX3lxTE44UUxKN3IzbnBLTkR5TE5VSHFxOVBOSUx1R1pNVU0wS3BiUU02cHJBRktxSER0aVQ5NGZtMWgyc1lMcW5mVzFxbE1yUDhaR3hZZzluOHVhVWNpaVFFY2xjcFZoNnRocG52LWU2T2ZRRE5LSTlJMFZGOW1Vb3podm5lU2RxS1FMZERhZ2dsV21Qak1wSnJFWmF3OXlPcmUtMGZIM0ozSmpSeGpaMmtmY1pnNnZ4cDM1SmpnUDBQZjR0Rw?oc=5",
       "published": "2026-12-24T20:54:09+00:00",
       "source": "Telemundo Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "PREPA and the Authority for Public-Private Partnerships accuse LUMA Energy of withholding financial information - El Nuevo Día",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRm00aC1sQXFJdDg1RXdMWjFEYXNVTzFzcGZ3RTNDQVFVTjd0TGlvRDJ4c1J4R240WEkyVjBGalB3dURNWF9Ob3ZpOHNjN1ZMWWl4T3JxVks5OFdMLU9FMmktTjJZQkZUVk5DbUNWSkg2MVVRX012SWlRM0U1VklOSERRMWs4RzRBbnVSeDF3ampUcXFiMW85dC1FWmVSVHo5eGNWeVdaNTdlMkFuQVl0aHp0M1ZxX3NyLVVLQTI0N20xTFVWSnJxcGRCY0paMm9XVzF2Y3E3RkJKZjJFdWpmb2xkd3hfZjZZUnQ4bjFDSQ?oc=5",
+      "published": "2026-12-24T20:54:00+00:00",
+      "source": "El Nuevo Día",
       "platform": "Website"
     },
     {
@@ -3899,6 +4046,13 @@
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZEx0TjVSN3VmWHdFTzRFbi0yMHpZaVpDdVhLdVQwUk85NmNDOTM2S1hiSV9kdTNPS1gxMjdmR3lzU2tiMVBNc0Rla2tubzMwczI1VmFEeXVxajlMYjBZRjFrenB2M3lpUllLdFkyZnByNXc3aTBhVDllaDl4S01WeUNQcWN3RGgtVjdHVzN1ZmxzQzdGVmZYakF6b0tjQWhDUXl4dnp2MHp6TmFUZktuRHM4S2otdmxKNG9wVzl5enU5b0dwSUZfS3Y2VVZMOW5ybFJBX2ZPdFBFbTZ4ckVLYldvSQ?oc=5",
       "published": "2026-12-24T16:57:00+00:00",
       "source": "El Nuevo Día",
+      "platform": "Website"
+    },
+    {
+      "title": "Cómo disfrutar de las fiestas navideñas sin descuidar la salud - TeleOnce TV",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT0hudG1JQ0VfVlV6Z3BlVXMwN2pJOElzcmMzVlB1VnBqSUFuMG9BajdodENkcXh2NjdPOXV3empkTjZqYmdlS3FkS3ZjX1ljbWoySHFFSmpQSGluTXNSRzNCYjdtU2tSNEVRNEpJVEUwX2kzWjZoczdHck9FUGlaWXpDSjdFQm5GVHVNN0NqZkJ1cmZXck0tU0Z2Y0RXNVhs?oc=5",
+      "published": "2026-12-24T16:55:51+00:00",
+      "source": "TeleOnce / Las Noticias",
       "platform": "Website"
     },
     {
@@ -6174,13 +6328,6 @@
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOHN0Y2t0TkdOTXViNkNvWFZaa0xDY2VRVU5STy1uMmhyc1VVUk1hSmxOZzEzTTMtY19xVXFEVXVrTHJmbXh5YTdZN3VGOWVoTFY1VXA4TXVNME5EU0U3ekt0cnZIYkc4MWdFZGtmUzN2SERmSG5CUTZHYTA0UjA3OFg0VVNoVHJNYXo5LVR4am1HTnE1S0lLV29CdUpVemhKbHZCZzIybVloTnNaY3hYblZ3Z09rS0xxMl9tdkdiczR1WThiME51bQ?oc=5",
       "published": "2026-12-23T23:51:27+00:00",
       "source": "TeleOnce / Las Noticias",
-      "platform": "Website"
-    },
-    {
-      "title": "Dueña de Tampa Electric adquiriría el 50% de LUMA Energy - El Vocero de Puerto Rico",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMjVTYmlrQW5mbGl2ZWVJUno5UmU3bWFzVzlOQ0FEM0FlazFVSldNVjVPcUJObVE0V3BrZC1VcFZtSnc2Uk8zdFNuVHVybnVMQ2pXdEw4S1BkTVYzQlZEWnl6aG9FZ3BsQ2ZpN1lmeDB3WGk4TjdOYTN0OXRDQXZuaXByeEEyRTBDMW0wVlo2bmF2WUtJN2dJN2RJSGNGLXJsZHd6TE0yV2tzYW5tOUpqZVBRa1hFblk5TXE2enZ6UkpSSkVwekFuLUFidkVqbTlnNDRuX1c2Q0LSAd4BQVVfeXFMTUlPcjdNM0VjSnNVdWN1bkJab3Y0em5DUUtMbTJYczdsY29wSGxYQVNYUml5RjlNa29EeTBsTGtpakZKaC1vSm5LbFJRdEtmdmFtTlNadjROSXd3VlFuNzVEQWFjbTN3SWlZaUxnLTNSdUpfX28tMkNyVWhQX0laRDROSjVlMnhFOGVyaG1UX0ZKQlF0MGZVbmpDUkkwRW41YWR4dDVvZG1WMXE3anU2S0xjUVVSQXVsNE9PenN2bmV1dzEwVmQwWS1PX3Q2emM0T1lIY3FOUksyek1CcDhB?oc=5",
-      "published": "2026-12-23T23:33:00+00:00",
-      "source": "El Vocero",
       "platform": "Website"
     },
     {
@@ -10675,6 +10822,13 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQODloZ21lVmZicjgtbVRGLXM1SmFuX2l1cXplMVlvWFdTbTE1QVVYLThVQzZ4dGxlZU5Fem5MX1FsQmt2X3dmeE9SQXc2TXlmd1NFVUdhNUZPb3dzc0lqdXhaeG1DbWpnTHNBeHYxVVRPWE15bUdDNGhMWUY2T2lmRjY0YWdrcjFwcDJnZTRPZFJ0SGxOaWlNc1d5Y2wyVXBxVUdRZTYtTUtqTTlQLUFLSDFIQkVSakg2MDZGdWhkNjBrbWh30gHMAUFVX3lxTE5NUEg1MVlWdGhlejRpVm1wNnJPeWQzZjdOR2ZvcV9yd2ozU2hZM29JV1pIb01RNGxVTmpIQmtYZER1U1ZaX21LYk1oZnJVNFR4NTdOUTAxWllzQ1dOeTZiSFdta1ZvSEhMVkFyb3FjMlktUURERnRROHJyZWdfbzhhNEFuUEhPVlBtM2RuNUREWDNTOUgyOUd6Rld4UDIzTlhPNlhyam1pMVVaZEdVQU9QS2RoLU04V0tERlBfLVNSWUd3ZEI0MlZzd3NsOA?oc=5",
       "published": "2026-12-22T21:44:31+00:00",
       "source": "Telemundo Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "Investigan si incendio en el Bosque Estatal de Maricao fue intencional - TeleOnce TV",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM2lIQzA5MS11cmI2Q19ORk1JbTQzSjc2ZGhQZTI5X1drcUkzZzI2RktfMmxBN2dxS3d3UUdfbHNwSS1uSU1nTWF0NDlPZF9FMVdXMEpsbWJwUUV3aXRYWmdjdUlsX3JvbXN5NlB0cGt0VGtQOTl4RWg3QTVTMExMQ3ZKLWNub1dPcGdPUGc4WWZDc1Q1cE5HRllUVHFmNkRaQWZFNHBnU3l1MFZYZXc?oc=5",
+      "published": "2026-12-22T21:43:55+00:00",
+      "source": "TeleOnce / Las Noticias",
       "platform": "Website"
     },
     {
@@ -16313,6 +16467,13 @@
       "platform": "Website"
     },
     {
+      "title": "Papa León XIV pide a los líderes del Vaticano enfrentar los abusos con transparencia - TeleOnce TV",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa0RDTGVNX0FWV25jOFczQTZuRmktbWoySFlyd0xib1hQR0RRbnV6WGFFUzFENkVWWUZ1dmlVZS1yaTRlcHU4RTNTR04yVXJEVGNkZHJIMThJN1JqN0QwUFR0X3NLcXlDeU53OFRlZVlyaEVUMUpiVWk0U2lzMnZxMDFQYWw4WDAxTVlaSEFtQVF5ZVJPOTJkelN6R2FJUHpUQ0trWHQ3ak9hNmdyanNsWmM2eWstV2VwcWk0clVabEJLcjlPSVJwc0E2aw?oc=5",
+      "published": "2026-12-21T13:55:00+00:00",
+      "source": "TeleOnce / Las Noticias",
+      "platform": "Website"
+    },
+    {
       "title": "DRNA exhorta a no entrar por 72 horas a playa donde apareció ballena muerta - wapa.tv",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZjZHU0NYX0JWeDJvTV9JSjlPbjNOX3lCd0xsN0N0UlNhNmFVUEZDVWNXX2tMaHdkTGNoWEY0R2dCQURyMFhsNlFZdGJTYnkxWUZHUlMxeTRaSVdCdkNyNHdOYlN3RmkzT3pUQzBwRXJuNGd3Mkd0anZ6TFlMV182dGNhZ1doU1VkeG1HTFp4T3B4dW1IWUdRYVNGbV9IOUVMSmt3bm9rdjYwQ0JLdlVFbEZ2bUd2Z2VVV0dHMWVqSkdGM2w5TkhkVDhXNmFPVDVtS1RCclRtWUd1MnFCVk01d3ZfTlVhZlJVck11RTdR?oc=5",
       "published": "2026-12-21T13:54:43+00:00",
@@ -18623,27 +18784,6 @@
       "platform": "Website"
     },
     {
-      "title": "Más personas empleadas - NotiUno.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX3o1Nm4tVjRFN2R1RUtaS0w5dVIwZ2tXS3V6NkJrWlZGeGJDYmZfakVZbm51a3B4dUQ5ZWl0M3UxbWh2QXR1Qjd4YVdkMmV0V1dqN1JnMWxrM1ZQam9xd2g5bUU5NFY0LVlIaVMzSlN5VWgxc3ZqNm9DVzN4Tk1KdWhNbkxDbWpGWU56ZWlHQ3ppVGU1THZPbWpYOWdqRWhUQkV6eEZPMVE?oc=5",
-      "published": "2026-12-19T18:58:00+00:00",
-      "source": "NotiUno 630",
-      "platform": "Website"
-    },
-    {
-      "title": "Arrestan a hombre buscado en Ohio por asesinato - NotiUno.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOelVVQVBlWl9MNkt0S1l0WnplUnFiS1VPUEdfdjJLcV9qOXFVQWxoOXh0OTFGcC1KeXJKaHJvUHBlTG8xWl9aZUVBRFp2T0pUUzctOUxLVC1SaTNhenhHclpQeUhtaTRWTFRaZGdKOTliT2p0UVpzcUpCWjFRR2RPYnpWV0JUNndWaWxzeG9BaWlQUDNfRV9CWUdJUnFlNDV6b0txSFVPWFZZVUNZVlEzUm8yVl9oMWdVOHpVRVlNMXIwV1lKYThxZ1pB?oc=5",
-      "published": "2026-12-19T18:47:00+00:00",
-      "source": "NotiUno 630",
-      "platform": "Website"
-    },
-    {
-      "title": "Sentencian a 11 años de prisión a hombre que fue acusado de “carjacking” y secuestro de una turista en Barceloneta - El Nuevo Día",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdUJuNVdvZGdUNVdlMDZyYlVJTFlHUkVGMTlXMWs0R0JwOS1WdmJubDZmMHY3S3RPQ05fTDNPUDRmcms1a3FmNTlIY1lwbFBqZ1QyNF9kbE11T3BzUFVuN3hUV1J6bDVXRzNPSHVOU0ZWOEhBdFdrWnlnQ1g2elRrT1ZvZmh5dExUT1AxQjBYRHVwOWprcW0wMjY1SGhZLUNQb0J2ZHFna2pNTTNNUlQtaHJaTXdtckhOeFIxeWpKVVFaeXNWakdLdGZrUGNCektxX1FCYU5CNGUzd3JyZEhNUFZKNjlLbEdNLXlmYldPdEZIbnRScVpkSmt3?oc=5",
-      "published": "2026-12-19T18:40:00+00:00",
-      "source": "El Nuevo Día",
-      "platform": "Website"
-    },
-    {
       "title": "Luis Gutiérrez padece de parálisis supranuclear progresiva: “Seguiré activo otros dos años” - El Nuevo Día",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZV94UzBrRVlmNXRkdkxfanhWZGkxREt5cmU1eks2R2Q3S1NjYVduTG52Sk1BbE9pb1ZNQURCUHJENUJCN0VwOTJTanFDcjFlSkVBbk80VDljR0FIMHRLRUE5a1lWX09RMkRIM3pieUZBYzdWZ0pHUERPOHJjWGNqOGhWenBDOHpEYUF2SkZUNTV6MmcwbDgxNVhYRGp4VDJuSy0tand2UHVQM0Y0dzNZWjRJT3BGY2RHeVpRM09CSHFuQU9rUkpSS3I5RUhLUkctWjhZQmJ3LS1FTlJHN3gtaHBfQlFsVzlzSHo4Mm1UMDM2NTg4UENaOTVGRlg?oc=5",
       "published": "2026-12-18T10:03:19+00:00",
@@ -18718,8 +18858,8 @@
     {
       "source": "Telemundo Puerto Rico",
       "platform": "Website",
-      "status": "Error de conexión",
-      "detail": "HTTP Error 429: Too Many Requests"
+      "status": "active",
+      "method": "Google News RSS"
     },
     {
       "source": "WAPA / NotiCentro",
@@ -18730,8 +18870,8 @@
     {
       "source": "TeleOnce / Las Noticias",
       "platform": "Website",
-      "status": "Error de conexión",
-      "detail": "HTTP Error 429: Too Many Requests"
+      "status": "active",
+      "method": "Google News RSS"
     },
     {
       "source": "El Nuevo Día",
@@ -18742,8 +18882,8 @@
     {
       "source": "Primera Hora",
       "platform": "Website",
-      "status": "Error de conexión",
-      "detail": "HTTP Error 429: Too Many Requests"
+      "status": "active",
+      "method": "Google News RSS"
     },
     {
       "source": "El Vocero",
@@ -18820,8 +18960,8 @@
     {
       "source": "Red Sísmica de Puerto Rico",
       "platform": "Website",
-      "status": "active",
-      "method": "Google News RSS"
+      "status": "Error de conexión",
+      "detail": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "La Fortaleza",
