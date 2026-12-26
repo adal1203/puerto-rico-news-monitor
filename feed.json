@@ -1,12 +1,103 @@
 {
-  "updated": "2026-12-26T12:37:53.220173+00:00",
-  "attempted": "2026-12-26T12:37:53.220173+00:00",
+  "updated": "2026-12-26T13:28:30.687235+00:00",
+  "attempted": "2026-12-26T13:28:30.687235+00:00",
   "posts": [
+    {
+      "title": "Noticias (página 101) - NotiCel",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MaG5NQ2gtZEJtSnJRdlFYWFY3RkxSWU5wR1ZUWFFZMHpRallQTlFhdlo1anVweTJaMC11b3lSYlRaRmxXTi16bXppOTBFek1FaWZ5MmNkekxLWXc?oc=5",
+      "published": "2026-12-26T13:23:26+00:00",
+      "source": "NotiCel",
+      "platform": "Website"
+    },
+    {
+      "title": "Llueven apagones en Cuba en medio de la presión de USA - Metro Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUnZzMVNOV0lrOFBSZHdBcmw2d0ZhM2stUG80cjNUSU5IQ2NmQjhEemlOWndzbzNYcmV2UHRuTTVmVXI5Mk1Gdkk5SVp6M1NfR1k1bWpIb1l0Z1NCNTAyemZrZWN6WDBhb3RQZUdkVFhEUklDZzl3ckhwOU5mcHU1OVBEUXBSTjY1cWgyTEFrWXJ0bkpFdzNReUMwNDc?oc=5",
+      "published": "2026-12-26T13:22:29+00:00",
+      "source": "Metro Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "Al menos 4 muertos y unos 20 heridos en Ucrania por ataques rusos tras acabar la tregua - Metro Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQWtwblRKWkk1bnRzLUlaUEdHc19fVGFhNkE5RjlocjMyanlOcnVZMEk3bnNSWEt4ckJydHZmdVNzODY4R1VPRkpHOFY0aFRVRjhtNVRqMjNKZ1VSMHI4clIzTHBoM1Z4bGhneEJ5ZVFmWlZEOTh0ZFRLbUJrUjVuOThoaHdyS0gxWjc2RDRSS05QTFotNklYODRFRzctazNxVGltUDdHRWU0a2ZLUk55VlVVZkhqMGJzRnBvVE9DOFRHRDU1NUJFTA?oc=5",
+      "published": "2026-12-26T13:22:29+00:00",
+      "source": "Metro Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "Raphy Pina reveló que será abuelo por primera vez - El Nuevo Día",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVUlCSGtPZGhCU1NIazJYSldHQXV3OFJOaS1ZMU42czZCMC12c2FnXzlZSEdaM1BBbS12N1Z4STV6RWx1Nl9hVU9qU3BHMTNiYTVBbmhZN2JLazcydWhCV2J1QVJ4SXQwZUVJaWZuNklIbVN6c0loLXRMMVNmS0F0UGlWbmdKanM1QTFfZ1ZRV1lrLXR4MjhMRjhtVF9VX3ZoVnhSekcxMUE4WDhYZHc?oc=5",
+      "published": "2026-12-26T13:16:06+00:00",
+      "source": "El Nuevo Día",
+      "platform": "Website"
+    },
+    {
+      "title": "LUMA se justifica por apagones durante Navidad - Metro Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZnNnLWtkVG5qT3I1LU5iYkJCVVdNRUJNUEpLeFVPaU1QNjhaMVhUWXRMSnFwb2lqemxkbUR0YndveFp3UnFaQ0cxZVNYWG5NQzh2VHpJTVRSbGp0SldVNEFHYjhQMUY5a2hVN2o1VDdHbU0zM1g0cXN1ZEZsYUo1MERPS3Bzb2Jsa2QtYk1Edm9yQQ?oc=5",
+      "published": "2026-12-26T13:12:29+00:00",
+      "source": "Metro Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "Isabela celebra 10K con Milly Quesada - Metro Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNzkxR1JFQlJJTmtBX1R2VVJUcGFDR2VCcW1MTzVqRW9MRmd4M3VZWFpXNmhpZ2Znc0Vwd1R2clFmWUFpbFYxZkRXM2tIeGFZLXZUeHRzVWl5ZUkxQXpEZlNPN1hoazhZdEJ3S3NvTDJieDVNUlE4YjBwX1R2RTNOaWpMZmtHa2p0UUhXc1hCaw?oc=5",
+      "published": "2026-12-26T13:07:39+00:00",
+      "source": "Metro Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "Grandes emociones en la Navidad de la NBA - Metro Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb0ZMb1daTVBVQm1KWGg4dVRGbEhfMnRQLVBqdVlwWkFIcmJTWjVlZ1BURU5tNlRoZHhudjF6dW5KTm1hUmdySEtNaFZhNkczSi14RTFEZUpSU2FfY3EyVmxhQUs1cXFwVWg5ODlhWGFKWTE2U2JXdS1ja2Jac21wVUpiSzZLbWlwSlFR?oc=5",
+      "published": "2026-12-26T13:01:16+00:00",
+      "source": "Metro Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "Aury Cruz jugará su última temporada en la LVSF con las Llaneras de Toa Baja - El Nuevo Día",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ1pmYzlUaVZLSVBFZkR6TFdRY0pmQ1RTdlpXT2FLdlZFLVdGb1dQZ1VNMnhsLTZMUDdlSHUzd2d2cEVEZ0VUTTVMaXNlQTNnWkxaT3VOOF9SMmdXcXlNYnhDNlc3Qzc2c1ZmQUpaUEFCbXRMdFloenN2OWlsUEZROTNUMkJFZGVVakw4dHRvdFo5eHVvaGs4OElUWnRaZXJqMmE1WXVVNUlOZkZqaHUzX3BqQjhDZTRGVk1WRW5yc1laN3ZDV2F3?oc=5",
+      "published": "2026-12-26T13:00:52+00:00",
+      "source": "El Nuevo Día",
+      "platform": "Website"
+    },
+    {
+      "title": "Roban arma de fuego en Cabo Rojo - Metro Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50X0lzNml0TjhHX3J4NXVEanN5VW4zdkkzeExyalZ2Y0VDdWR0Qm5MTDJ0STRHcHI5RVVpT1FmVzlXdmhHeXhYRGpXd3FkdzZXS2FUdWl6T3ZkRmJlMDd5bDgySkVQdnU1cndlaVFnemRGS2ZsWEtNUFdCR0hzLVU?oc=5",
+      "published": "2026-12-26T12:56:57+00:00",
+      "source": "Metro Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "Sin generación temporal hasta 2028: LUMA Energy detalla obstáculos para las interconexiones a corto plazo - El Nuevo Día",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVDlwRksxZUVNa0xkMGt3b09lTmpmb2tpYnJYZ2RDTFdqcElQTUZ6Y2Ywc0gzTDVEVGhQODRTMExvQ0NEbGpfeFlJY0ladE1feEhEUThJWFM4RkZKLWNYWTRXb2dULTJDUndsLVVUZS1wV3piNlVtelJmZDFYT0tQTmZNa18zWXRiaGxjcmZoNWxaUGVGOTJXaWg5bHN5OGlFZUFycUhsZVlCYTExMHVmNmhiSWNnanVidm83R1ZuWWdvMTVHNVozeTdHVHlNcE1HejdCeV8zZWRLTUhXMGRQTWNVRWdkYWFiZ2JZ?oc=5",
+      "published": "2026-12-26T12:51:12+00:00",
+      "source": "El Nuevo Día",
+      "platform": "Website"
+    },
+    {
+      "title": "Cali celebra la vida con salsa - Metro Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaHZQMVBDdlJ1NzdHSWcwb19WRnpNQTc4ZzFyZnNWVFVHcXlQVmU5bGdQamd6S2t2UVFjYW54TEJwSTU0QkZNRzU2U1laMzlEaUlIbkc4OFpaMnNoRDUyTXIwNmFTUFhDMk5lNjVTZzNPOWVRVzlLVUdMRzJYTmFSZHhRRlE1QQ?oc=5",
+      "published": "2026-12-26T12:37:29+00:00",
+      "source": "Metro Puerto Rico",
+      "platform": "Website"
+    },
     {
       "title": "¿Tienes luz? Cerca de 70 mil abonados están sin el servicio - wapa.tv",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa01QOEtMRm9VSHhtazgwSl9HYWRkc3RRQjR4YUQyTWZRbl9zaV9FbkxsRXRZMGkwcWRFbmdpODFlODhqVC1hdWdydkJCbjlxWHQ5ZERmZ2IyamphYjBqWXRVTHhTM1UzeGJHdGJOWkpTZ1NscjJENHBUSXdxSUhaTnlNa19JdmhXQ2dJMnlHN0YyLVJNQVRtQXQxU1RWa1F5Q2lzY2stSkdqbnFNb0hVUGVXSGQ5ejhDN09FaXItRHpxU3FiUXpUMFNiUEpCSzlySGtoQS11SQ?oc=5",
       "published": "2026-12-26T12:36:31+00:00",
       "source": "WAPA / NotiCentro",
+      "platform": "Website"
+    },
+    {
+      "title": "LeBron y su hijo hacen historia - Metro Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90ckpTYTl1WU11QWNpc2xuREdDVjU0dXEyaUtsSEt5M0lxVmdKb05zTm9lLTd5a2Rub255Y3dJMUYybzVwQWQ0Qno5azFVcHJody1YeTlhcDctcnVGMUVFekdrVUFweTAtYXBYaTMtMkFONmN4QWE0ODJ0SDM5QQ?oc=5",
+      "published": "2026-12-26T12:35:52+00:00",
+      "source": "Metro Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "LeBron le amarga la Navidad a los Lakers - Primera Hora",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbzAyZ3l5R0JwR0RySW1CYmRGckNFQ0R6YngwVENfVE1JakZmMFlOQ0ZLQWtmelc5NkYtd0NsU0I0Y2RkWkJLd3VSMGwwTWp3RDF6V2RLak92WjNVNUdiVnVCM0pWYmNyTk41SHBSbThVcThpSHBjdWMySnQzRy10QWM5akU5S0RLTGgyTF95UkttSUhZelZzaC02TQ?oc=5",
+      "published": "2026-12-26T12:30:48+00:00",
+      "source": "Primera Hora",
       "platform": "Website"
     },
     {
@@ -17,10 +108,24 @@
       "platform": "Website"
     },
     {
+      "title": "Más de 69,000 clientes de LUMA sin servicio eléctrico - Telemundo Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYnVwd0JDUHc4bVFob185TVJLMzl2anFZM1h3S3RwZ3NrVzk1YllLTDBTek1ydmJhakZiSlQwdWJxR0JXdkUyNWNFNGtuTDdKTUhKa3VQQ0VEY3VzQkkyMk5pZlE0UXFhbllQaTF0aXhvNFNNb2o2MjE0Szgyclh1RHFtUmhMLXVqS2VOaWtqY0huRzhCd3FjODhHWmxucGphbC1fekpJQ0hJQ0hjMnpv0gG3AUFVX3lxTE5sRUx5LUt3dlpuNzJnM3JjUm9namgxaDlCaVFZeHZnNm1lY21iMmhNTzJYMDZvZWdRTWp6MzBqNXhSbTNXTE5RQVBlUnNUeTY4MVp6blJ5REZVWXhIdXE1M1d4bzBDbkUzdVBsVW9PZ3JKY2k5R2RSMkd0OGVveHVPR0ZkX3JiOXJuTXZvWFljOUR6Z2hxSW9KN2dFOWdyT2w3S0lVZERSWnJmWHVWVFVqNS1Hd241WQ?oc=5",
+      "published": "2026-12-26T12:26:14+00:00",
+      "source": "Telemundo Puerto Rico",
+      "platform": "Website"
+    },
+    {
       "title": "Baja la gasolina para el fin de semana - Metro Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZjRTWHkxWnNWdU9zSmotMUk1dlY0SUx2SEF0bXROY3ZOMWE2bEVzQ3hWWDI0a3ZreTZGU2pzQlFWSWlYdFNBODFRVGhQeTY3N2VJalQyUmk3b1k0VFRSNzEybVBRUElNRWJELU5GbHBWLU5UdnM2aEZhQko2bi05dWs2YmU1QUk?oc=5",
       "published": "2026-12-26T12:22:30+00:00",
       "source": "Metro Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "Se espera que la actividad de lluvia disminuya para esta tarde - Telemundo Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWGtWUWs4SXQ1NktMdEp0empFaTB4YjJ6YVZXSFRMNmtTMzZqUUI1VU1aWEhYdWFKYmptWHZud0djUFFMS2l2SU56RnlETWFfS2ZLWFBpWFZlSFVWMUI1Mnp1amw5NWFQbjRFcENPY0VzZ2N5aDNxQ1NzLUEyaWhBSkR5cTdBYW5NZ1NOZVVJNklKNVhSRDV3R21oNmFwUGJTTTdNMUxJTjVaS1NjczJuVy1nS2tRaE1tQ2I4aNIBxAFBVV95cUxNbndnMDRtV3lfcF96OXM1SzZLcm1sRkEtZHpwWEdaWUZKNHY5X1BkMHBJZGFRcDBmdzZ0TXdHUVBFeHpYajc0NmpqajlyOG9fMEVuMzh6bERoYzU4LXhLWWRpRTVvUHFPdHlHc1ZzX3BKXzY0NDNZTlQ3UzE5R3JiSkJLSUVpNnhTbjFzRDlFdElPV2hUYWhIa3d3XzZkYVk5NC1jMkVVMEVsOHl2Wlc1SFRFb1pPMkdIVzBaUndQWkJ2Smpr?oc=5",
+      "published": "2026-12-26T12:16:42+00:00",
+      "source": "Telemundo Puerto Rico",
       "platform": "Website"
     },
     {
@@ -31,17 +136,24 @@
       "platform": "Website"
     },
     {
-      "title": "Raphy Pina reveló que será abuelo por primera vez - El Nuevo Día",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVUlCSGtPZGhCU1NIazJYSldHQXV3OFJOaS1ZMU42czZCMC12c2FnXzlZSEdaM1BBbS12N1Z4STV6RWx1Nl9hVU9qU3BHMTNiYTVBbmhZN2JLazcydWhCV2J1QVJ4SXQwZUVJaWZuNklIbVN6c0loLXRMMVNmS0F0UGlWbmdKanM1QTFfZ1ZRV1lrLXR4MjhMRjhtVF9VX3ZoVnhSekcxMUE4WDhYZHc?oc=5",
-      "published": "2026-12-26T11:02:54+00:00",
-      "source": "El Nuevo Día",
+      "title": "Hombre habría lanzado por la ventana a bebés gemelas para vengarse de su ex - Primera Hora",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMUx4VlR5WTJZejhXYWxQY1ZGN1g5VGxobGljSDBQcXZLT3hvSEpxaGtWcXNCZ2JXZXpOaGZudmp2dDE3VGtESERvR0hlR3NmdXhyWE1xRVRhNktBS3MtQ3ZMTXVoZWd5SF9xYnFGTXNBT24xRmFyVWZfamlyLVZvQ19JQzdvSVVyb2FuTk1HdTlkQVBLX3d0a2lTQ2tyRnVFNkRrWnBxQTVrbFZJOWRNTC0yUFk5dTJ2NE9sbTZUUTVadzA?oc=5",
+      "published": "2026-12-26T12:12:22+00:00",
+      "source": "Primera Hora",
       "platform": "Website"
     },
     {
-      "title": "Aury Cruz jugará su última temporada en la LVSF con las Llaneras de Toa Baja - El Nuevo Día",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ1pmYzlUaVZLSVBFZkR6TFdRY0pmQ1RTdlpXT2FLdlZFLVdGb1dQZ1VNMnhsLTZMUDdlSHUzd2d2cEVEZ0VUTTVMaXNlQTNnWkxaT3VOOF9SMmdXcXlNYnhDNlc3Qzc2c1ZmQUpaUEFCbXRMdFloenN2OWlsUEZROTNUMkJFZGVVakw4dHRvdFo5eHVvaGs4OElUWnRaZXJqMmE1WXVVNUlOZkZqaHUzX3BqQjhDZTRGVk1WRW5yc1laN3ZDV2F3?oc=5",
-      "published": "2026-12-26T11:00:47+00:00",
-      "source": "El Nuevo Día",
+      "title": "Avistan frente a la costa de Cuba un buque de guerra de Estados Unidos - Telemundo Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZFNJbEhEZW1WZk5vVTdYaHhrSlM4dDJNaFhlcTlaYi1NZUN6VTQwVzZuRHJDY0ZXb0VWM3U1dlRidXdQdkdjQkp2LUQ4Q1lSZzlaYWFveU54cnpCaHM0cjZ4MzA3UTFBajFKVl9lYm9oSHZMMzc5VzNXVlprZk8xNjV5eHRaM2J4TzVQWEFtaGxvd29heUNqZGNmbWVEdWl2TnE5MVdBNzVIc2toX3JmMmlmZFl5M3BmZTdQcG9fWdIBxwFBVV95cUxNZW1BUXlpSjllVlhRbDBWZmpDRHZUX3BfUjZEUExhaVZLRzVSLW5ITXFZUU5NcEp6Y0lLcFNWZXhzeC1wVnVGWWJ5cE8wS2xiMmx6M0FWZ2pTZl84LVZCMjNUZkY2QXlfQzhBTUZ5NGJDZUlTSnBpcjhZUWdVUmVjRzJBcEFEcnktMWhmNHpIZ1d1cTkzVmRiS0JIWFBBX3hmY09SZ2c4WGEwbnNyM2EwLU1HSlN5VGhxMFFCcDc3VEVrZUw1eXU0?oc=5",
+      "published": "2026-12-26T12:12:14+00:00",
+      "source": "Telemundo Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "¡Hay boda! Catherine Castro se compromete en Nochebuena - Primera Hora",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbDZHc2VqT0swTzVEM1JZMkdPVkl0bUNYNHhENzNlRmFtSTB6Vzlqb0RyZEh4aXlDRDN4bWxXZ0luUW9zNVV6WjEyRklPMEQzT0xCclZCcXBzaWRPVEpuWl91eTlReE1uc01haGU5bHp3dmFMWllzLVZZcTM0d2lOU0tjdXE4VFFCS3RLbWljTnBHVXR0X2VObjVHOXBrOU52ZDR1Ny1OR2xwQlFQUTdTT3ZJbWI?oc=5",
+      "published": "2026-12-26T11:13:55+00:00",
+      "source": "Primera Hora",
       "platform": "Website"
     },
     {
@@ -87,9 +199,16 @@
       "platform": "Website"
     },
     {
-      "title": "Sin generación temporal hasta 2028: LUMA Energy detalla obstáculos para las interconexiones a corto plazo - El Nuevo Día",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVDlwRksxZUVNa0xkMGt3b09lTmpmb2tpYnJYZ2RDTFdqcElQTUZ6Y2Ywc0gzTDVEVGhQODRTMExvQ0NEbGpfeFlJY0ladE1feEhEUThJWFM4RkZKLWNYWTRXb2dULTJDUndsLVVUZS1wV3piNlVtelJmZDFYT0tQTmZNa18zWXRiaGxjcmZoNWxaUGVGOTJXaWg5bHN5OGlFZUFycUhsZVlCYTExMHVmNmhiSWNnanVidm83R1ZuWWdvMTVHNVozeTdHVHlNcE1HejdCeV8zZWRLTUhXMGRQTWNVRWdkYWFiZ2JZ?oc=5",
-      "published": "2026-12-26T09:15:20+00:00",
+      "title": "Oleaje de hasta 15 pies, corrientes marinas y lluvias marcarán el fin de semana navideño - El Vocero de Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNk5FOWxzYnhrNVZQcHZUU0cxUndqUmxrbFloWUl0VXRJbGJjZi1EZjBpVkZadVNfcXliZk1PQ0xqSW9oN0FkdjllcVZ3X24yU21EaUF6LXpYdWhYQkdHbXNlbWxlMmVENnFwRzZqQUdxa2pBbjNrSGhHWDFjX3RoV00yRUJLX0hZMWJDWmhsNkgyTGRYMmpWck01Z011bE91dFQzb195YkI5YUtmdkdvNkl1cTdsUFlWYWNVaE1ETUJEWTVEakViUjVPR2NRS0xjZF95Z29XUi1KSGVMc3VTTE5PWXBaMVdoakR6VjZoeHFoS2VQM1HSAfsBQVVfeXFMT1M3RXRUWlZ3X1dlU3BvMV95c0V6XzBsVlRmUmpHSjhCNkJYVHlWQksxVVZ6ZndYcDZCWlpYMkRwQjZnYzFUNzlvMFNoUXBqdzQxVElldHM3MU4tVjAzdFFGa2N5Y1hhZ1EzaWNsWkE5eGRMZTdYU2RUZkNZcnptWm5aWVRLc0NBLU5ZVjhuT1pjc3EtODVWRF9TUlpNbXlkaVZIWWxCRFpMMHplTVVkUTlTc3F3UGdDTUJIUG9fMFlpcnlZU0lid1lZbTIyc2RnLURzUlplaWFWUEJ1YmIxcWFZZXFqNlljM2ZYNzFRbDhoMnA5bzhReG9iUFE?oc=5",
+      "published": "2026-12-26T09:40:00+00:00",
+      "source": "El Vocero",
+      "platform": "Website"
+    },
+    {
+      "title": "Irán, sus relojes y su película favorita: lo que Trump dijo a niños y militares en Nochebuena - El Nuevo Día",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONHk0b3BNcl9GX1BtbkphUFdTdENzNFIyQUhacDY4b1NYYzhDeHFrUUFWTjNDT0VRdWhHTUZwd0F5cWFSdUV5a3JORXI1cUZyQzd0elp6NjhpYXE3NjgwY1NLd0otM0oyZ2VyR3M2ZUotTlVkbVpyell4SzE5WHNnd2ZzRmpsX2lLN3h0WE5odzNmdm1GSVgyR3hiMGR6YnRzTjFqQmozNV8tVzNzRWV0TnJwdmFHY1A3Rmxpb0oyNG1VZGpfcEkyZGZkcUZ2cmlQSTlnbkdUMHowd09vQW82SFpFQV84QQ?oc=5",
+      "published": "2026-12-26T09:14:00+00:00",
       "source": "El Nuevo Día",
       "platform": "Website"
     },
@@ -381,7 +500,7 @@
       "platform": "Website"
     },
     {
-      "title": "Muere ciclista tras ser impactada por un auto en Vega Baja - Telemundo Puerto Rico",
+      "title": "Turista muere atropellada mientras practicaba ciclismo en Vega Baja - Telemundo Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTkJ3TkZhdjd3c1VQeENNNXE5TmVXWjVUcXg3dnNFbVAtSExscEtwYTdTUkhSaVpTcXgxa1lTY1FIdFV3N1d2czl2X1R2eEt1Q2dkRmJnWWRWdmk0RE5CSnVHclB1SlRMaVBNM2txRDYxTzZxN2RxZlNaTDZoS1VNem9IbXhPMTRVVXdvaDkxRXJremhlamZLNGd2QUhyUnZ2VlVXU0tFa194TFVSNkU5VGQxVW1wSmvSAb8BQVVfeXFMUG1BMEtGYXFoRW1lMEhKQkdjaHQybDVoZE00a19uYTdzMXQyUEpPUEgzTW1fUXQ5WmljVkJ0MkpkSEh6eXpFUTdISW5zWjdIZ0FZa2FXUmgwdGU0bFBER01fMnh2ckViMmZkd2tkM2ZCVU5sNml1Z2R0SVA2QmJKcU45MHdEYkR5X25JS0lGUzNiR011ZDFDMUI3d09wSlVRQnJDemVzbW1sQkpGOTl6RlVvd1N1Q0o3Unc2cTJ6Rnc?oc=5",
       "published": "2026-12-25T22:06:22+00:00",
       "source": "Telemundo Puerto Rico",
@@ -448,6 +567,13 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPenAwWmlldXJGZmlybmZRd3RjV0h3THlLWG9RVjV0MU5DWHlGa2Q3Y0ZhcmlrUjZsYTZVN1NRd3gybVBKcEtLQk14RGRYakQ4cWRMV3RiXzNmY1M4c2htbjZvUzhzMDk4OHVxc2hVOGp1ZnRGNTJrRmZqWGZpTW9fa202b2xmUEtRNlJGNzY1T05qemhReDhWVTFEdzZwandfMWhEVmtMVVJPbE9sdUZmdw?oc=5",
       "published": "2026-12-25T21:32:53+00:00",
       "source": "Metro Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "Arrestan a hombre tras querella de turista por contacto físico no consentido - Telemundo Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSzBMZFBTMGJhUXNfX2tYZXZuSmk5bVozbmdiaTJFcWxHZWVIMXVtUGdMdFVNU3lXQU9IMnhxNTdSNVdrZlp1cVVTb1lrQVpSZnY2VlFVaTFLQjRLTmF6eUxScDl1eTdvNi15N0gwWFpvSUNUX3BsRi1FYXdFbGdtM2gzVlF1MFBnYWF4RW84VVRDWU54OW13Z05BMlBLYXMwekxobGFiYnhZWnU3VmVsek1xMXQ0eUw5WXNfcXlGQUFBQmNMOFRKRXBrMEo0V3RYeldQZThhdXTSAeABQVVfeXFMTUJNT2d4cUQ4RzY0SjR2dTlOTUdKQW5zYnV4VExQandJWnY4MWM1dlFnXzhPSHE0cF9ZanRYMktTM3ROTzZvN1Ytd3p5dFBXTk5YZW9yTldlS2pkdU1iVUdFVlJneVpIN1dDakNnUXFEU2lYUTFPVjlHUkV3RE5zakFtSmw3dzR6Z01ySDFoY05XTmRCVTdOOUlZMzY4N1ptS2JZYW1XSzh0U2FZdXYtMDZaWGJTSEg5NEdhZ1lXek10LUdyZTlCNkM1QWVXOHRJdWtLSWlveXJaYnktSEg2bG8?oc=5",
+      "published": "2026-12-25T21:31:39+00:00",
+      "source": "Telemundo Puerto Rico",
       "platform": "Website"
     },
     {
@@ -1011,6 +1137,13 @@
       "platform": "Website"
     },
     {
+      "title": "Incrementan las llamadas de sobrevivientes de violencia de género - NotiCel",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTmlCWXloVWJHM3liT1JzYmJrN3dfSDdwcFdDaE15aFN5Q0llNnhiaEFtREFoUXZpSGtaTHkySHJlVnd6R0xoVW9VSEJQd29WS29SVnJZZ3FvV1VIRWo2SHAwZERQZGZ6VTB2Ry1uNkYtWWZfOWU3T0IzTENaTlVWaExnemxqTnFObnZ6MjRXMzNoWGV6cmVHVFJ6UmpzZngyRUxlUWxmY1ZaU3Z4dHNoOThTU2RJdk1J?oc=5",
+      "published": "2026-12-25T16:00:00+00:00",
+      "source": "NotiCel",
+      "platform": "Website"
+    },
+    {
       "title": "Encarcelan a hombre imputado de agredir a su pareja en Loíza - El Vocero de Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQT21HTm51VFdkTnAxRHZGUGsyQ1pPdFY2Z2w4LUJFbE9vNmJMelpZcENLLU1ub1F5S0d2OW1VcVlYT185RmZ6ZkxyVkZnZVBXbklEYUJ3Nl9Ba1FaQ1M0eGo2QUN3TXR0Ul9qSjVMVmNkYkxxRV9ZU1JBSVRhc1BRLXlPUjAtZ2g4N28zdUViYkRFR0wzM2dhY0xxVFJuaXdMaHJsejRZQmNDQ1UycC0xUUJpQVJVNnpVVDNDSkdLbGh5eUdhdDhhdmJNRnpGcTRLYW9IaS10OXhUb3pFbW9OTtIB5gFBVV95cUxPN1U3VnVIa09IaDNxd0NwSWZzajh0c3dTbFI2dHNxQXBmN1J4clh3OFdQX3lWNW94dzJQdnlhRl9TVkRlaWRSVW03WXUwY2U1UG9pZEYxV2Y4MmFmUjV1dThreWtMVEgyUFgyUUNZN1UtaTROZ3NyZUNxb1NjTDJLOXI0MFVHUG53WDlXLXhQVnAyX05JbGZBRnl4blpzdGlFZDNyYWZoU3FpMG9CVmRFenVhWkl3UzhyYjRwV0ZacUk1YlpQSnhQZVJlWmhQQnFmRDB0Q2VUMlZBeE1JQkVsLTZ5QWFGUQ?oc=5",
       "published": "2026-12-25T15:51:00+00:00",
@@ -1389,6 +1522,13 @@
       "platform": "Website"
     },
     {
+      "title": "Olas de hasta 15 pies en Navidad: advierten sobre condiciones marítimas peligrosas y lluvia - El Nuevo Día",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNb1gxczNqSWI5dkZJQW5tVDN6NnJ2emFjQjkyeU9KLTJTUGNLTGdIdDg2YVlMNU1BSTBzLUI3WFRUM29SVWpNcDJoVDU5OUJWN0dqUlNHS1ViZFZOZ191Z0pfVXFjak1UN3VNdEI2SVlUZkNUbTZucnN2RlBMX0hXSFU3Um1wb09fVEJCWmdYRU5VRC1ZVHh1V0VwRlRHZ0ctZTVwb0VtOUJyLUhxMDE4aEpRakluNVEyNzdBZTBqRHV3RUp6bnJ1UlJaRlFSWk1GWU84S1NISlVGZHc?oc=5",
+      "published": "2026-12-25T12:11:00+00:00",
+      "source": "El Nuevo Día",
+      "platform": "Website"
+    },
+    {
       "title": "Hombre se accidenta en Añasco y permanece gravemente herido en el hospital - wapa.tv",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQVRodm5FaVNwa29KcE90bERaZVVUcE9qOVhLM2RXems5bmd4ejZsRUdNTzVvNEZTbUJEQlcyRUdmVzVfY0xCV3JMZUZzcTU3X29tSDg5Sjl0SDlFdEQyU2pNUjE1ZVdkb1VHS1FOWUEzWXFTM3NMMzJtQUhNZmhTcjd3b0s5T1hVdlNLLUtnVmJBcHFrSTVBTXFDNnZOS0VwMGlrV1NjQ1hsdmtFcGRqakE3M3pOamNzaXF4RzIyZXFIX1N2WGYyNXNOR1FfUkNlamIxT2ZMcDlZZkRscHUzc1hoaGdpOS1lMDNSODBR?oc=5",
       "published": "2026-12-25T12:07:00+00:00",
@@ -1431,6 +1571,13 @@
       "platform": "Website"
     },
     {
+      "title": "Cayey: municipio estrena atracción navideña gratuita para toda la familia - El Vocero de Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNd0kyUHN2eDBSczNzVkZoWDBtRHItWW44NGsxYmFORXJ4YzB4enJTdDhNTTJnUlQ2ZmFzZHhBT0hmZ0tXTERFejBpb21POWt2S0x3SjZyYTlpV0RFMTY5Ykt0OEdDRmFQdi14alAzZllnMkNfYmRwRUdQTlV6UUU0d2J1SG1IaVVNeTQ0c3hxUGp6X0NXakp4dWoxaFhpM1E2bGNNS3NVQzNVcWZGT0pXeVdMaGtNRkJzV0xOQ3dsSmZUSUhGdGluZ01IVWZ2ODVoR280bzh4eXRfOExGWlRWWmpmWC01ek84cXZ3NG4wY9IB9AFBVV95cUxQRTJSM05PM3F1a0NBVjhZQk5BQkgyT2J1YkpYZFBVZ2lrbEY1UHRmZGpyUnFaTDl2OW5xekRfc0tsMWlZMUt4ZjNvRXBUWlV2aEl0anNsOXZMZGhZZE1zVHo1ZmNLa0JIaFpJYnFYYWRhT0pLMVYzTk51YXpyUEw1TGgxUld4T2F1VU5XYXdKeldWOXBnUm9QbExJSFcwSEpMTDdjZlhOcjQyNVdkd3ZVaElON0pseGFaM0s5LTJmVWEtY0FIa2M3RW85VU1FYWlDWU5xY282NjlGRThsaVhsMW1tVnlYZGpjVDQ3Sm5IZkdfSlF2?oc=5",
+      "published": "2026-12-25T11:50:11+00:00",
+      "source": "El Vocero",
+      "platform": "Website"
+    },
+    {
       "title": "DRNA suspende búsqueda de cría de ballena Bryde hallada muerta en Manatí - El Vocero de Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQUFndDF0S2Y5NUVtejV4SWtrTmo3cmNEV0RtUmRhUHhxMGdkM0R0WG5yemhySUlXQ2hjdDlpdjZFWE80eEhVLWdFSDltSnBKaXVldUdPUEhpZUxwUFUyOGZKVFNUTGI5QkZUSkIzaWFNNF9YcTlycTRXY01VeENTem94NVFrNDFsNndlbW1ZU1RZVXhMVF85UXMzY2t0UVZzWDhyYVZIMEVldGJFdjV0eEJoSlpRcFU3ektyMlJZRUFSX0VNM1Z2UjRyYWc0c1VsT1pTNnhmM2ZFRFA2bGN6VjRVLXJOTUh3WXIw?oc=5",
       "published": "2026-12-25T11:45:00+00:00",
@@ -1449,13 +1596,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWV9STVRXZ1ZaRlVCNmd6a0Ruc25PVDFKcEJzS3ExbGVhYWFrVlh2YzB0c0QyVzFLWWgwMERaU1ViSU84Z1BuWlU4bDBKTC1HWTlScHptSXg4aHhUUjkyYzE1U1dTQ29fMG9MbUl1elNfLWw4THgwMWIyUkNKZFBaNnZrWThrelJXYU9OSHBRLWJQNFNRLXZmMWZRdGhCMEUtVWZTWHNDTV9EN3ozNmRqN0xHdmdGazVRUm91Ylh2cHZ6UQ?oc=5",
       "published": "2026-12-25T11:37:27+00:00",
       "source": "Primera Hora",
-      "platform": "Website"
-    },
-    {
-      "title": "Cayey: municipio estrena atracción navideña gratuita para toda la familia - El Vocero de Puerto Rico",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNd0kyUHN2eDBSczNzVkZoWDBtRHItWW44NGsxYmFORXJ4YzB4enJTdDhNTTJnUlQ2ZmFzZHhBT0hmZ0tXTERFejBpb21POWt2S0x3SjZyYTlpV0RFMTY5Ykt0OEdDRmFQdi14alAzZllnMkNfYmRwRUdQTlV6UUU0d2J1SG1IaVVNeTQ0c3hxUGp6X0NXakp4dWoxaFhpM1E2bGNNS3NVQzNVcWZGT0pXeVdMaGtNRkJzV0xOQ3dsSmZUSUhGdGluZ01IVWZ2ODVoR280bzh4eXRfOExGWlRWWmpmWC01ek84cXZ3NG4wY9IB9AFBVV95cUxQRTJSM05PM3F1a0NBVjhZQk5BQkgyT2J1YkpYZFBVZ2lrbEY1UHRmZGpyUnFaTDl2OW5xekRfc0tsMWlZMUt4ZjNvRXBUWlV2aEl0anNsOXZMZGhZZE1zVHo1ZmNLa0JIaFpJYnFYYWRhT0pLMVYzTk51YXpyUEw1TGgxUld4T2F1VU5XYXdKeldWOXBnUm9QbExJSFcwSEpMTDdjZlhOcjQyNVdkd3ZVaElON0pseGFaM0s5LTJmVWEtY0FIa2M3RW85VU1FYWlDWU5xY282NjlGRThsaVhsMW1tVnlYZGpjVDQ3Sm5IZkdfSlF2?oc=5",
-      "published": "2026-12-25T11:31:00+00:00",
-      "source": "El Vocero",
       "platform": "Website"
     },
     {
@@ -1596,6 +1736,13 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTUwyS1NhNVVhb3ZJNkZubjhoS3lOYkpIYlVEYTVjYmxUMDJ2dWhyQ1JmZ3dBU1MxTXl6R0VVSF9CTEZWdTRLZW9NUU94dVo5cGhRMUVwQWxsbnNldW9IOTBXcnh5WjlCemYwdDhqbThBaDRKSUFWODUxWUxDVXl5S0M0UG55MXJJbTBkSEhPaFlFZXA3QWZRMFJ6T09veVJCbzhJZURDeFk4cENVdmcxY1NVS3BVWUwwclNNZXZjeEkxRzc1Vnc?oc=5",
       "published": "2026-12-25T10:18:00+00:00",
       "source": "NotiCel",
+      "platform": "Website"
+    },
+    {
+      "title": "Hurtan equipos de construcción, cobre y una guagua tras escalar instalaciones en Ponce - El Vocero de Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNlc3b3lydDQyVGQ0N3BlNk85MUlNQkxFNENKenFsczlGelVvRjVKQmozME45VGpRMXh4UThTaUdtRzNMVUtpNDVFWml4X2lEcXZMV19pQXlNZDJTOURleERiX1dseV9MT3hqS1JGU3pxYVVLRzZRbE1lamxjLVowZF9jOVdYajI5a1cwSWRZbTRpR05ONVpXWVp1RHljZ0tydXRUVUw4eVBjSkVlbjZ1MHBKdWx6bmlnS1k1OWlGMlh0QUx0QnMtMHZlbDZHRXF4MmZjMXRtZVNkZEJ1TkdTaXp1NnpSZko4bldtZEgzeDFGTFRRMWNITGdISl81WVJxNUHSAYcCQVVfeXFMTzd1QnEtV0lMeXBQRS1yZElpQ0xSOVhVNENhRHF4Qm1vRklscC1EWVBEVTFoWEpYWlBiNVN0WWRRVnlHRklCMk1MMGNPTENUT1JQbzh4ci1VSF9Yek5rQTB2SzFBMU1fRE9ZRE5nYnBHNi02bC1scGkzWllCaTlBRG16QUh1ZVE3dlREWlZjdUpnMmZhd2xURUFGZ0NlNk8tRmtHeVNUWk5PTlFPY25ZbkkwZnE5bzNUeDVlMUtBLWNWa1dydV93dE9QdGd3ZlFUaDdSNE5jYlhWcjZXRWhwaG9fR3hjY0RPQ3BCUVpCMzlXWDFPSEVON1c3dTBFRURRLXlTNHVpbWc?oc=5",
+      "published": "2026-12-25T10:12:00+00:00",
+      "source": "El Vocero",
       "platform": "Website"
     },
     {
@@ -1951,6 +2098,13 @@
     {
       "title": "Muere hombre de 41 años en choque de tres vehículos en Toa Baja - Metro Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNzQyRm45RzJvaTVXczlIdXI5NVlsTGJWVWRnZFpROWdib3dhVTJISGhlNTZRcmd4U3VUeFlIQ2QtdUlwY2l6ZFVaM2tSaWNiWWhkdHlyYW9Xd0FUNWs4a0txN2hIaElVM185ZFlocXJ1T3NWX1ktT3lBSnZ5YXdaMUhHR18tT0xBSUc3R3IycUdDa1JwY0NNVDRsLVdaRkVpRndDQmhmRHk?oc=5",
+      "published": "2026-12-25T01:19:05+00:00",
+      "source": "Metro Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "Recursos Naturales descarta continuar búsqueda de la cría de ballena hallada muerta en Manatí - Metro Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV1ZsUWI3UVpGSjFiUXFSZmJTTUZRSFl5cEJBRE82NnBodV9pOHB4ZHUybXpUSVV0eWJETm5sX0tBVXMwOXdtRkVqeDdOanhnMFJtaWY0ZXU5WV9vbzJOYkw1VEFFa21SNG1ZSmlNcmc0QlkwTksxZDNLQ1JLd1I2MjNMY19ycDZrUzM2ZGhVcHlfd2d3ejkyUDZfNFFRaklVb0otd0lmc0tMLUxaZHpIbkQwa2VGdlBneWxMRmhSYmgzWElZRUgxTHNxcw?oc=5",
       "published": "2026-12-25T01:19:05+00:00",
       "source": "Metro Puerto Rico",
       "platform": "Website"
@@ -2749,13 +2903,6 @@
     {
       "title": "La Fondita de Jesús celebra su tradicional almuerzo de Nochebuena - Metro Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQmh5UVVYUkttV3dXcVAwcXFxaUxHaFlFWUZza3VQNFlaSFhtWlI3LTlDZG8xLTkxSVE2Q0FybDRMSTZwWTFmbXA2bzhxSEE1N2hDTVhqdFF6cWQ2NlhyMW1tZUVMODhOMVZVejQ1VUJiTjlseklnNzJhVUtXM0xKeUJIbFh5dWd4RTRYVHV4ZVl2YVhlRmJvTy1MRm8zMGRXQWNvS2pyRktmdmM?oc=5",
-      "published": "2026-12-24T19:09:40+00:00",
-      "source": "Metro Puerto Rico",
-      "platform": "Website"
-    },
-    {
-      "title": "La Fondita de Jesús celebra su tradicional almuerzo de Nochebuena - Metro Puerto Rico",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdFVIaHdDd0VJYW1fSUI2OER4eXZpZ3dqYTF2NEV0MWVSVmpwRi1ZaHdBUTNHa2tvREZiMHNqWm92Ti1IRERjZzZnZWx0NDYwT1ZLQVVRYnRYaUN3d1huTHJlTlExbnNsWTI3ZlZPa3hpQUVMN0RvcFRxNWVXMmhKOWU5dE80X3RTM1V0UzlUbXJMU1RQenRoQlN1eG5NRG1KZzkyRVhzYWQtUQ?oc=5",
       "published": "2026-12-24T19:09:40+00:00",
       "source": "Metro Puerto Rico",
       "platform": "Website"
@@ -3706,17 +3853,17 @@
       "platform": "Website"
     },
     {
-      "title": "Los New York Knicks pierden nueve de sus últimos 12 partidos en la NBA - wapa.tv",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYTYtZWJwcWlhcmYzQlZpNlUzZGxtWGU4MDFmNm8zcURzdDNHTUtQN1E3LW1iT0I4eXppSjZ6YlN5YndHQXdwMEpsRFdqS1RXeExSX1V2ODRrSzh0d0FZM2RPOGNKXzFLSmJYb3VwdDNjQVlmb2tpUkxaTHIwVU5lS1dBVldFcHZ4QUU3YXVJZndrVDR0eEtia05hVUppVmJ1NDN0OUxUZzVRR1BjbklrN1FiTURMMHc4b0QwMnR1SDFDYkk4cTlOYU5VQUtxamhiTDd6bzl1RzRzSEZzUmpMaVFDcWItMms?oc=5",
-      "published": "2026-12-24T14:41:44+00:00",
-      "source": "WAPA / NotiCentro",
-      "platform": "Website"
-    },
-    {
       "title": "Suben a 27 muertos y 53 heridos en la explosión durante una oración fúnebre en Pakistán - NotiCel",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOalR6di1nZXJMVXlEYno2NXNwaG5qSGFwS0hVNmZLWDRhWnphZnJUci1rZmpUb3FrNmR6NjdmZlZFbm5YUEdybDlnXzUtQ0pEY2VTa2R2S2RMeExPeXNVYWRQZ1duNjdrNWwzUmRtOVV4ZnNaNGNWX0tjY1F1UU1MVklnUHBMMmljeC1YdTk1Q1J1dzFXbUp0ZVYycjQzT1I3ODkwU0g5dTN5NDF1aDV1VjhrSzB6aWtxNlNGaWVobXRTQlFGWjdKSV9ER1k?oc=5",
       "published": "2026-12-24T14:39:00+00:00",
       "source": "NotiCel",
+      "platform": "Website"
+    },
+    {
+      "title": "Los New York Knicks pierden nueve de sus últimos 12 partidos en la NBA - wapa.tv",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYTYtZWJwcWlhcmYzQlZpNlUzZGxtWGU4MDFmNm8zcURzdDNHTUtQN1E3LW1iT0I4eXppSjZ6YlN5YndHQXdwMEpsRFdqS1RXeExSX1V2ODRrSzh0d0FZM2RPOGNKXzFLSmJYb3VwdDNjQVlmb2tpUkxaTHIwVU5lS1dBVldFcHZ4QUU3YXVJZndrVDR0eEtia05hVUppVmJ1NDN0OUxUZzVRR1BjbklrN1FiTURMMHc4b0QwMnR1SDFDYkk4cTlOYU5VQUtxamhiTDd6bzl1RzRzSEZzUmpMaVFDcWItMms?oc=5",
+      "published": "2026-12-24T14:37:20+00:00",
+      "source": "WAPA / NotiCentro",
       "platform": "Website"
     },
     {
@@ -3829,6 +3976,13 @@
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSXNGVTAzU0NqQUg0Zk1fbFAyUVRwT1VSWC02ZDkwRUJJRF9zMXZDSDYtS1M5QnJ2T0hSb1RvT0Q5aFVrWjBuSVM2TC0ta3ZWdjZlQm8wSjEyNWJpZGotM1IyVWZnOTB5R0VMaGlQWGZfblI0X2xQU3d3X3lkamNmNjRRU093QjZkQ25FeGswVEF6azA2WVZ0Y3BKLUZJU0FySGpBOHBIS3Q2MFFrNV9qMm9Na3N6OTBYd0ZoSjlua1ZFZnZMZ3duS1VYeFZ4Ym9ncFh6MWhoYTM0ejJGRkRxUGE0NzRrZUFXYjJ5ZDhzZlNlU0U?oc=5",
       "published": "2026-12-24T14:03:49+00:00",
       "source": "Primera Hora",
+      "platform": "Website"
+    },
+    {
+      "title": "La Fondita de Jesús celebra su tradicional almuerzo de Nochebuena - Metro Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdFVIaHdDd0VJYW1fSUI2OER4eXZpZ3dqYTF2NEV0MWVSVmpwRi1ZaHdBUTNHa2tvREZiMHNqWm92Ti1IRERjZzZnZWx0NDYwT1ZLQVVRYnRYaUN3d1huTHJlTlExbnNsWTI3ZlZPa3hpQUVMN0RvcFRxNWVXMmhKOWU5dE80X3RTM1V0UzlUbXJMU1RQenRoQlN1eG5NRG1KZzkyRVhzYWQtUQ?oc=5",
+      "published": "2026-12-24T14:01:00+00:00",
+      "source": "Metro Puerto Rico",
       "platform": "Website"
     },
     {
@@ -4340,6 +4494,13 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEMzNkIwaFcySk85TzlOLVBOZGFhQlpINFgtQ19FQ1prNVlZVmhhaEdoNnJQVmpFZEg4NjloaHlETWViSERJZzhBS3NBTm5lUE5ZVnBfWDk4SlE1aVZpLTBZVUFJRWV1QkF5VERJVWRqT0RzVkNxcWpWTXo3WGpObVZ4ODRPV3A1SlE?oc=5",
       "published": "2026-12-24T11:48:56+00:00",
       "source": "Metro Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "Bajan las ventas de cemento en comparación con noviembre de 2025 - NotiCel",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2ZDZVRuYUdsNWx4bHVncWloZ2RoUWh1MXJqSndmbU5RdGNrNGp3SkFOYlVva2tZSlIyUG1LS1hVVkhLV2VEZkotSk9tODhHM3hiSmdfQ3VrNkd0a2hzTVVLS1NQd2JqeG0wZFVVaDZOYnFuWGwycnBjeGQ4NTJmcnJFMVloXzlUbVNjUXUwZHlQeTJQY0hzS0g1bnZpNEJKTmh2cFB3?oc=5",
+      "published": "2026-12-24T11:40:00+00:00",
+      "source": "NotiCel",
       "platform": "Website"
     },
     {
@@ -9868,6 +10029,13 @@
     {
       "title": "Policía enfrenta cargos por alegados actos lascivos contra su hijastra - Telemundo Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRDVjVU53a3F4NVRWTl9ybzFHZ21hX05jVllXQWRiTWZ2d0hGY2pnRzFDRHg5bGZnaHVRWlJWU2Q0a09ZdGRzVXQzMFNNcEdUSFhQM1JaeVJfSU9MZmNMQzVmb1ZibGstR3J6SzVTbzkxazZSZDZlU0p5M0RRZUJaRGV2TmlUaFFTTVIxWGdDRnBCSl9HcnVZZkF1TUlyOVpTaU5CTlFTS2VRNHRfVXp3RjRza3ljRXk1WFQzX0hMM2ZUOWwyRFdj0gHPAUFVX3lxTFBTdHhzcUtycURMMUFjQi1JV3RTVVYyZlBvMzczeHJmQnMxODZhR2dkbk04ZGxBTjROU3NuVW83VXRUaDA5QzFmMnVYWVJRNTdhamFhN1JjT190VHBoSzNjUEg4RHlTc0g5ZEJvSWFnME1YSkxsbHBWMEk3ZXlicmxIaVFERmFzM2Y4QkN4RGo0VzFNUmlEZFFPSmpZejE5UklxOFA2VFNFUEdUODFkZEVzUjVDZEdKbWlZRnhDWTNxUENicjN4VjBKSHBPalV4bw?oc=5",
+      "published": "2026-12-22T21:14:01+00:00",
+      "source": "Telemundo Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "Policía enfrenta cargos por alegados actos lascivos contra su hijastra - Telemundo Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRDVjVU53a3F4NVRWTl9ybzFHZ21hX05jVllXQWRiTWZ2d0hGY2pnRzFDRHg5bGZnaHVRWlJWU2Q0a09ZdGRzVXQzMFNNcEdUSFhQM1JaeVJfSU9MZmNMQzVmb1ZibGstR3J6SzVTbzkxazZSZDZlU0p5M0RRZUJaRGV2TmlUaFFTTVIxWGdDRnBCSl9HcnVZZkF1TUlyOVpTaU5CTlFTS2VRNHRfVXp3RjRza3ljRXk1WFQzX0hMM2ZUOWwyRFdj?oc=5",
       "published": "2026-12-22T21:14:01+00:00",
       "source": "Telemundo Puerto Rico",
       "platform": "Website"
@@ -17755,23 +17923,16 @@
       "platform": "Website"
     },
     {
-      "title": "Arrestan a hermanos acusados de asesinar a un puertorriqueño en Ohio: uno fue detenido en Ponce - El Nuevo Día",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcURaTTVXQ2ZKblp0T3ZQbDE2NWoxQTVlOWdYVmRxVFk3dXdNWjgxNlpkeFRVY3hINllrRjV1bGNKaGI3OTJEQ0NSQjNaTm12N0FlTEJrcGtieUxnUGZQbnpnV1dPTVZ1Qm5sa01XOWg0Ykc2RkVOZDcxdVhiT2I0T1ZuWGpuMDhad2pra09ZVHpVQ1JKZ1VpQUtsMHNndVczVVNWVUNQSGtrbWVFbTViMVJocllKTHhwUmF4aWZfcDV4WUJENkVmZ2l0SWd0NmlKaEExakdrVjRKc2tYbkN2VQ?oc=5",
-      "published": "2026-12-19T13:22:58+00:00",
-      "source": "El Nuevo Día",
-      "platform": "Website"
-    },
-    {
-      "title": "Accidente de tránsito deja un poste y tendido eléctrico sobre la PR-1 en Caguas - El Nuevo Día",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNnNIRGZaeHlLamczbzNYZ3JVaXotMkxRcDk3bzNqdnVwWDhBUVRrWkRoNWhHNDdmYjZETWVXVmRJQlNCeE9zQkJVZGpacEIwTmJ5TE5uaXNFM3ZZQndGMUdJdUx4QkFRcEVZRENIQzZtYXB2bDZFV215MVF1SVpjb05LN1lYUWtwRXdLOHBIS3YzbkRtQVBDdlowaEo2X2VPQlpXc3BBNnZFVWx3RnYyNGd3UWlWR2VXWkJBN3B4ZTNWTl9lRWRGUEtKUWs?oc=5",
-      "published": "2026-12-19T12:56:00+00:00",
-      "source": "El Nuevo Día",
-      "platform": "Website"
-    },
-    {
       "title": "Heliot Ramos quiere continuar con los Yankees: “Tengo que adaptarme a lo que me den” - El Nuevo Día",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUkMzM2JrV3ktYnQ2TGhUOVVqMFRHTS1VV1paZFZVRFhzLUJPdzh5M3FvVG5JaXBGZG5kcDRSdmwwZnVTbE42MXVhNkF4VkdXQXhhd0hCeFpRMkpEdzNTYm5jYy1iUXJBLXpOQUE3c3RhZkVxUm8xU25YT2JXOWYtY1d6VDVGVlo2NTNGMkk2S3JEVEFsdGZkQUdCczU4TnV1WDFnQnZpdGYtUWh5SUl3clQ5ZjA0WlFFNXl5UFY5SHRPZ01IcTRnZEJZZHg?oc=5",
       "published": "2026-12-19T03:12:38+00:00",
+      "source": "El Nuevo Día",
+      "platform": "Website"
+    },
+    {
+      "title": "Luis Gutiérrez padece de parálisis supranuclear progresiva: “Seguiré activo otros dos años” - El Nuevo Día",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZV94UzBrRVlmNXRkdkxfanhWZGkxREt5cmU1eks2R2Q3S1NjYVduTG52Sk1BbE9pb1ZNQURCUHJENUJCN0VwOTJTanFDcjFlSkVBbk80VDljR0FIMHRLRUE5a1lWX09RMkRIM3pieUZBYzdWZ0pHUERPOHJjWGNqOGhWenBDOHpEYUF2SkZUNTV6MmcwbDgxNVhYRGp4VDJuSy0tand2UHVQM0Y0dzNZWjRJT3BGY2RHeVpRM09CSHFuQU9rUkpSS3I5RUhLUkctWjhZQmJ3LS1FTlJHN3gtaHBfQlFsVzlzSHo4Mm1UMDM2NTg4UENaOTVGRlg?oc=5",
+      "published": "2026-12-18T10:03:19+00:00",
       "source": "El Nuevo Día",
       "platform": "Website"
     },
@@ -17794,6 +17955,13 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOFp4VEVDVlBraTh5OWdURnpHSnlNQkhkeWNGY0I4T0d0Ym56QjgwRmMtTVNMR3JTYlhEczY1cF96VDY0QTNlVVI1c1cxak52SFJBcWRzaVhZMW9ETkhEbmVncXFxdjdYbkk1UTVDQ0hRREoxUk8zNDV4UzZVSWU0T3RzamNXMzJrREdQM0w0MlJiaWEzMGUtTU1rak9vX3ZINUxxZGtXWlpBVjF4eEhSMGdKMGNWT1RJbk5Kakt5SHE?oc=5",
       "published": "2026-12-04T11:31:40+00:00",
       "source": "La Fortaleza",
+      "platform": "Website"
+    },
+    {
+      "title": "Inventos hechos en PR: Wabas y Cornetta - NotiUno.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVjJoNkNCNk1ScnNLRmV4OWFyWEEwcktjNUsxbEZ6cnlSTXBsdGh2N19wMjRQV3ZMdVJoTXE3bFZ1TFhCSTM1bU1ZQlFxRmFSVmRIUXY4b2ZRU1ZuaG1QVjhPb0JEQXdUOFRXb1ZTVDdQZTlfZVc1WnJtVEJjTE5zZkV5UXp2SVBLS3NtTzl4TGc3a0poZ1o4aHlRWm9vMDVDSkFuTXhmZlFoY18tQ0h1N2VQVlY2WnBIT1VkbnhCdk1wdHRGQTZrYXVB?oc=5",
+      "published": "2026-12-01T23:34:04+00:00",
+      "source": "NotiUno 630",
       "platform": "Website"
     },
     {
