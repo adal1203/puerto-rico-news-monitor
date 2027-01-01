@@ -1,12 +1,19 @@
 {
-  "updated": "2027-01-01T04:52:43.613310+00:00",
-  "attempted": "2027-01-01T04:52:43.613310+00:00",
+  "updated": "2027-01-01T05:51:34.397870+00:00",
+  "attempted": "2027-01-01T05:51:34.397870+00:00",
   "posts": [
     {
       "title": "[VIDEO]¿Boyante la economía boricua al cierre del 2026? - Metro Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb3hURng3QU1DSmZoeU1hamh5SE9mSV9FR1ZhaDFxdlM0c05WcmNtcVYtaDlKM29hcXNYMGVBa2x6YkRtUHBrQzE5Tjhjbi1jeXQwaW00YzJiVDZUbVdteXhGNTZSYXNlY21XcE9wWDMxc3R1Nk1YQnRra2VlclNDOC1XTndoeGktSXhGdFRLRjI?oc=5",
       "published": "2027-01-01T04:02:44+00:00",
       "source": "Metro Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "Asesinan a dos personas en un incidente violento registrado en Ponce - El Nuevo Día",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0NpZVBTbzZ6Z1FvalY1YU9DeHRKLWRISkVJTW91dWlxMlRWRDNNZGx1U1lqX29WWGZWc0UtWDNOcEFWNE9IUTVCaldRaGVDdDdEWU9aRkItdHFONU9wQ3ZtMWRMWUlKa2VmQkdmQV90cFBCNXBDUkNqTDhCTDJiUkNBR1BhMmFEdDZnUEk4bmJSU2E1NFA5T3VnMUlkdXpiRFAxNy1ObFF6LU1MMDh4VnFkamhUdW84bEhZRUx3?oc=5",
+      "published": "2027-01-01T03:55:54+00:00",
+      "source": "El Nuevo Día",
       "platform": "Website"
     },
     {
@@ -42,6 +49,13 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNODJveHBidUxiS3NndldVV3VmYUZLSFk3NURpVkxfaTF0ZGhIRDhkT3VobnRMZFQwaVkxeXdmTnNrRk5wQlozWWQ2RWR5eXA5UmFjVllwbjdIQ2t1aVFDaGxpLW1fY1ZJa1VLcU5JQWRRbGxhU3VJUU5DX1dacUd6RURmNE9EU0xTQ1RYX0hHZUNrUHB4QkZQSXp3bFNXVG5LQzcyb0pDVmlqQWlRbVhCQzg4Z1FKanVnX2R5dUlUOTR6SGlGblE?oc=5",
       "published": "2027-01-01T02:40:00+00:00",
       "source": "Primera Hora",
+      "platform": "Website"
+    },
+    {
+      "title": "Gobierno (página 4) - NotiCel",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfbEtHSVRfWHVucXh6M1kxSUJlR3RNUkJjbUJCYjRiOWxDaEp3WThoMUhhR3BJN21MX1FVMzFJTV9zMDQ1a0ZVaDVGZWNoZHo2UWVyNThXTldTREQtaDZVaWZEeGE?oc=5",
+      "published": "2027-01-01T02:38:24+00:00",
+      "source": "NotiCel",
       "platform": "Website"
     },
     {
@@ -339,6 +353,13 @@
       "platform": "Website"
     },
     {
+      "title": "[VIDEO] En plena despedida de año: Gobernadora anuncia cinco nombramientos, incluidos Familia y Hacienda - El Vocero de Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQOV9FUDhveUxvSzY0V083QkItM0pNODRISkVqaDNOWDFBMWYtZDhsM181UF95WWc5UHJfcVRmY1ppcExxVVNsRlkzRmJVZVhwZF9pa3lTOVp3dUhKTXRsLXhCUEl3SnY2OGpjYnVQUUxKZEc2Nk5veFFhNk9WTmdPSURUaXExZ0Jmc2s5NFVwU3VBTm1vRjRVek5pbUItd1EyM0U1UmlDOUVwYlRIVzJ0ZF9ZYk9tN3VockszYi0wRlEtQUpNNUlaT2JfcWNma0h0S0VaZUx6ZjU0Sk9vRUdISzNDbExKRWpoTUJydEV1OVY4VnFVbkZYSWFlX0lMVkdsWnlpT1RMNVJYN3NLczBPc3dYWUI5WE5JSmp6a1RB?oc=5",
+      "published": "2026-12-31T21:44:00+00:00",
+      "source": "El Vocero",
+      "platform": "Website"
+    },
+    {
       "title": "Gobernadora anuncia cinco nombramientos, entre ellos los de Familia y Hacienda - NotiCel",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMW9sVXhKTkVSMmMzZ1dDaVQ0STF4S1FZT3c5TFItTXozc09oYUdKc2NrbjB5OVl6QTVoU1lRTjJHZFRkUXZRZ2V2ZUFCTHBGWHhCUDNWdVpzLVB1d1JiZWlyRUdMTzdqMnE2UTlRcDdGMDZNSU43VFJwZ24yR0RpcGxKUkdpdGdoS0ZBVi1VeGlxeTJFNlJxc0JvWVRQOFh2dUNIRUJRWl9QRVpqVWpLVDU5dm5NVTVMTk5ZRHpROTRPd3c?oc=5",
       "published": "2026-12-31T21:41:00+00:00",
@@ -566,6 +587,13 @@
       "title": "Estudio revela alarmantes cifras de casos de violencia de género con policías - Telemundo Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZFJwcnhxaGFwTUVQbmpkd1hUbllZZF9kLTJMMXZ5REMxNi1sYjh1dEhDRERzTTc2SGI0c2lDamdlMV82Zy1wZzVjZWNrT1lIUGJmNzJQZG5nUWtaUjA2Sk55ZGJPTUZ6RVQ1Nkg2dkNtRmc0N24ybDRBbk1sc0MzTGk5WWdVNTdYYlhsQjA4bmlPYi1ZejlaMmRUTjdQRk9fZ19wYXY1Z0NvSU80VDBYS1JSaFZ1bGNuRnEwSnNOV0ZoNllWWVYwT1pGWHM4SjVYNjI0SlMwc3huQdIB4gFBVV95cUxQRGZvZDBDNXA2SlBMVGxldWZGZlV5cXR0TW9ZYkQyWUZTM29TdlRwNHFzcXRrYjNuUTJ3MnYxYmRUQ2pLamR5cENJaXVkaUxEUTVQSVAzeFZxUFdOeHowSXRzM0tNMDNXSnltcEZ3NkF3RFA2cFZ2R1IwTUdmN1RDdC1VT2tJanZ4UC03MUFiR3QxQ1p5WkpxNTJ2QlBjY2xDall5ZHZpWHlGaWdEeGVDZ21QUFZEc2dpc1hfSTVCT3M1VThSZFIxS0ZkQjlrdEJmWjM5Y1A5UTRSRU5PZWVuU0FR?oc=5",
       "published": "2026-12-31T20:10:34+00:00",
+      "source": "Telemundo Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "Recuperan camión cisterna hurtado en San Juan - Telemundo Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeUxkSGZQaV9wcGNVUERUenJPZ21kUnVNbjRUcDJwbndRVV9UalJOSU5nN1hHT1lhUi1hdFZDZlJQN2xIeXZuTDFRdnVnQTFPYXBLX1c3cncyQkdnRTd3NnRPTi16UXZXZEZrSUZHT28wcnJ6LVIwMTJCSGJaOUlNR0hvZFZxakl0MUNoalFYejNZUEotTGc2RGhjc1VJdnJFdkt3bzZPMm5CRV8zaWd30gG3AUFVX3lxTE5oU0dsNnRLQUE2UnZHeDJaX05wbWM1VS1aTlpiQlhSSE5iVm5RaUhyVGJnRGdRYXVCc1lYYVpyX0o3bnZaaWF0WGU3U2F5N1B1NDNYSmxaREpxcGsxYzRReHZvcnM0ZGNJUVNqTS10Y2hDRWxXSTZNX1QxLUR2emdWLTV0dWFmVTFjd2l4RjFha3VzVUJHR3VqOU13ZmxyM2dJemFjTjBpdWVUaVEzRDE0NEVUTEt4UQ?oc=5",
+      "published": "2026-12-31T20:05:54+00:00",
       "source": "Telemundo Puerto Rico",
       "platform": "Website"
     },
@@ -833,6 +861,13 @@
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd0pvZnR6em1jMlo0ZjNzdDlzRTVXalBKQXIyWTIzR3lBdmswd0U4U1J0T0JpcTFVbE1mVEhOR2IzZUFXQW1wVTlTdzVDek5iVk9ucGcwenNEdGJ6UDJGN1A5RWVEaHlMb2ZSVWF0a3g2ekZveG9tdzJGbGI3UU5uQkpWYkNGd1BpVWJpcko1SzNaaDRCUTJ4SDJmUG45RjB1OUNvYUdza09rVTNxTlBvLUZ2MjJlQXNmQ2FfZkF0NDhTS0FiUjh3bw?oc=5",
       "published": "2026-12-31T18:17:09+00:00",
       "source": "El Nuevo Día",
+      "platform": "Website"
+    },
+    {
+      "title": "Motociclista muere tras chocar contra objeto fijo en Utuado - El Vocero de Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPa2dSWXVqakdVSXNVdUd2ZVY5SmU3blJualpXWXRuS1B6NkZGR1ExVlRrX0JQOENtbU51YTNQNVVWcXMyc3VMbzMwdzZUekotR2wwa1lTcUhhd3UxbEllQ1NFU2pOQ1dkMUEyMTVhQ1hKSUFjQU5qRUlmbFdnY2R3QWhVbTRhcjRIRkw4UmktMEtzUFNOamd2Z1ZZZkl1blJpbXUwVi1lOHFIOUVkWEZfUF9LYlhPYVBVZ0hON01EeXZQc3N4UFJNekw4WGY4RWZtc0xSRXdiOEdtTGRaaU1B0gHkAUFVX3lxTFBsUEdhaWt5TkNpblYyWE1uaFdJSWdpNGdweE9rSnN6NVFKSHJJLUVzQnNFay1OWjdoOTBmYUkxeTdBUS13M3NDdUlWc05TZnU0ZTlNNHRGd2JBRGVCVXNaSXZuNy1DZjdJeTJvZGVlYUgxR2lSRV9EYzBoS0N1TGRSbW1CM0NIc0g0b0VUSXV6b0ttZkN1Tjk3OEhCU3dVSk1MYzBMcE9WUjF3d3lDSllMSlNxTlZDT2hBcllqaUEzU0ZpRXQzd2R5Y2R5S1dFZFoyT3ExSzRETktSZzdSci1CaEJRZQ?oc=5",
+      "published": "2026-12-31T18:16:00+00:00",
+      "source": "El Vocero",
       "platform": "Website"
     },
     {
@@ -1319,6 +1354,20 @@
       "platform": "Website"
     },
     {
+      "title": "Sobre 5,000 afectados por retrasos y cancelaciones de vuelos en aeropuerto LMM - Telemundo Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRGxQSVBDZTgzMzNHTWpVaTlTNnNTUzNNV2NWaVgwZkJabDAza0JaSVJNZk5lVWtrSXBKVU9NRjZzb0FOVWtzMUo5Z1JGaUljMHh1dmk2VXd4c05YRVMzV2owdURva0RBVm9MOXQyMlBEcGxzdEVKVndtVWdJVC1jZ2FNMW1rcGhzYVVFM3FKeGRrbGtfbXJJRVF4VjhjdVBxM1V0ZzlvTWY2RkJYUFF3TnpzQWZCc25RaGx6czJsOXAwVXV3aUNhV25kR0pGcHpi0gHYAUFVX3lxTE1fNjFfTW1RSTZxSjFQSmFrU3N5Y21zUFUyS2NrbUxNaWxKNmhfZXFTbTFxXzdHQ29sRWh3NTBsVG1EbHR3Y0cxSGJwSTFMSFdjeDZCS1BTRGFaZUR3Ukd6eWhoQjdMXy1iUDdPRTBucWhRTFhvaFpvMDVscmwwSWZURVp4cXlQVUdVbGJmS1RETC05aHJRTmFtcUQybF9SYldxUUdwN214S0h3TXRQSjI4VHNCV2dEZ1hwMHI4N1FUMW1FRXBGYTNmSGxWbGl6Tnh0YjdqcFVSRw?oc=5",
+      "published": "2026-12-31T15:44:38+00:00",
+      "source": "Telemundo Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "Estos países ya recibieron el Año Nuevo - Metro Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXA5M1FmX3dpZGRXN05hNGIyRTZfS2RoQnVQa3ItZEhKZnhFUjF5cWNNb21NVFhCZEUtTUpOU1kzYVZNSnZoMnZUcThnaU5KeXktZURIQXlZdEUyZXk4ODlYMUlyTDBNX2d4RWRnVU9JLUNrQXVkQUVNUjRxVnRFcHREUENBdXpj?oc=5",
+      "published": "2026-12-31T15:38:19+00:00",
+      "source": "Metro Puerto Rico",
+      "platform": "Website"
+    },
+    {
       "title": "Autoridades mexicanas capturan a ‘El Circo’, presunto jefe de Los Chapos en Sinaloa - Metro Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQUcwU0JKR2tYclJGOEtxSWE3SG4wTHNGX3huSWkxeVRTX1IxRGRWcC1od1JiN3RBS1ZZeTBLZWhTTi1uX3lvR3dDbmZOUy1EMGxDZkJhZ0xyRmxja1FJX245T1Y4ajQ1QkFjMjNSb1ozWHowaFJ3LTY2RXdkcDd3YTZCd0w5VldQSnpIbGd3MDAzUkZvaGJEUHF2Y3RJZF93el9ZOE5tTkl3MmVKWEpvZmZfd1FzdXFKV1R1ckVwdw?oc=5",
       "published": "2026-12-31T15:37:19+00:00",
@@ -1410,7 +1459,7 @@
       "platform": "Website"
     },
     {
-      "title": "Se desata persecución tras robo de camión cisterna en San Juan - Telemundo Puerto Rico",
+      "title": "Recuperan en Guaynabo camión cisterna hurtado en San Juan - Telemundo Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQTRPdTZrZ29mZVF2ckxJbklyVjBCVEc2YTh4QmhfTVEtdTJaTlAzRy16MHdoQjFlYzJMdlpDVE1YR2RfVHhnNEFZaDJkOUIwVS1tMVRPU2s3c0ZGcU42clJJTVBFcmFpUG1Ld2E1RVpQNEhsNUNpb2xsZFFwc1hZNWxVQlBxTTRTNGRNd3V2NlU5LW5jbGR0Mk5ERXRyWGV2ZGFxOFN2TnB4MFRpcTVZUEJ1Nzc4b2dXdmZfbtIBxAFBVV95cUxNdE1rYlNBaWlBTEdXZENpTndiTkhEa1lFb2NWa2xDdXZzMTFTeEpNc1FPbXZtVmhOM2NBWTJIS0FoV0w1RWpiQUNDUU82UWh4RUZwSkZPUDhvNkJjRzRqb0RuMWNEYVJ2d2ItcjF0NlZlM2pZS2s2bWxNSWljVlp1SnpTeW9pYnA3eWZEeVo4WkU2N1FVWTVNUEpqSzBmWEJQTlZ4WXlxamwycXB1OW5BSXAyLXE1UkJ4M1RMZGljX0lxaVJY?oc=5",
       "published": "2026-12-31T15:09:48+00:00",
       "source": "Telemundo Puerto Rico",
@@ -1501,13 +1550,6 @@
       "platform": "Website"
     },
     {
-      "title": "Estos países ya recibieron el Año Nuevo - Metro Puerto Rico",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXA5M1FmX3dpZGRXN05hNGIyRTZfS2RoQnVQa3ItZEhKZnhFUjF5cWNNb21NVFhCZEUtTUpOU1kzYVZNSnZoMnZUcThnaU5KeXktZURIQXlZdEUyZXk4ODlYMUlyTDBNX2d4RWRnVU9JLUNrQXVkQUVNUjRxVnRFcHREUENBdXpj?oc=5",
-      "published": "2026-12-31T14:23:49+00:00",
-      "source": "Metro Puerto Rico",
-      "platform": "Website"
-    },
-    {
       "title": "Robo de camión cisterna provoca persecución en Santurce, sospechosos huyeron - wapa.tv",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbll2eXpuMWxneld0cTRVUVVjZEc4OTVjUG1rOEViZk53Z3NnZXY5bHpwLXQ0Y3ZhWVdaMmRZeEl4Qlo3Q1MweHJGU3NtOHhsZkpsQkVVdklaQjZxN3BRQjdtaWc3OEpzQkJ3ZHMtbVdGOWprYUN3YVRmTG5KQ3lKYmZmUUxfSkxYYTdnRTBQRnhBNHRpVEU5NjJ3MnJGRUUxSUk5akxxdHJmM25mSmk4NlhZZnpCZDZ5d2JzLS1UcF9KcXh5WUpZbDhCbm9mTHJ6cHVTNFY2VjlDZWwyQ0t4MG9jQ3ZMVEdLME10UlFFWQ?oc=5",
       "published": "2026-12-31T14:23:47+00:00",
@@ -1518,6 +1560,13 @@
       "title": "Explosivos investiga vehículo que ardió de madrugada en Vieques - NotiUno.com",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUi1QYURGTlNYUDJHZkVZUHhCQ25zelVVdzdHVWU2ZDJkR1VUS2xncm5TRmhBZzh6TDRJUWxRQVVTUU1IY2xFcmpjOUY4ZXhmdFgzbkJENjhKTkZ3UThTQ2NtSnRGQXpuUVJSNnpHLXJ6MHBWV3c1Sl9ZNVV2bDBKQjRiaGlIOWJYYW52TDJQVmFyNFpXa3JhRFdQWmdYT2ljck80c18tOXRNaC13R0lOa0dZZ2JiUktLQnVhcVRBdHNKUUFtMDd5UVVGVDNURVhRSTFhTjNrazFYa0dEVnd5UVNzSW51RTN0VVVJYWJKbnFqd1ZLU1hlaWhn?oc=5",
       "published": "2026-12-31T14:21:00+00:00",
+      "source": "NotiUno 630",
+      "platform": "Website"
+    },
+    {
+      "title": "Buscan a hombre de 86 años desaparecido en Coamo - NotiUno.com",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUldweUIwaE5vcGl2NnRpSHNzQXVaMXd6NVRWVTFEMk1pRmJobjVHTFhQeWtZUmFRa1dMbFV2bmpXaUF0RmdyQThEOTlRMDBkNnIwQ0xDOU5QZE9pZ2pUaUQ2bzZ3dGFNTlFoOHBJMERScUFucTdldzVmUjlNZEkzMUxMSldaSFM2NEF3aEVCOHUtdzhRb1lic19fWVhtMGU1MnhVQ21EMkNTTWxOZ1hoRDBrMGFMTnhRSXhoeDdqcUUtdHJfQ2NuaHF0cjN0dDNCNTZac1hhWWg2N2l3OXAtNnRpekl2RzQ?oc=5",
+      "published": "2026-12-31T14:20:02+00:00",
       "source": "NotiUno 630",
       "platform": "Website"
     },
@@ -1561,13 +1610,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNclVwb2ZKWkl3bnlwejJQTlhTZ2FvUEt2QVNtQzFtRnNLRHM2TXJQWDhrLVpmaEJIZFhJMVlIbTJPUjlscmFoTFZoNmp1TW4yRS1hRmJaUHZkdW1xSEEwN1BJN3BfQm1zRGRVY1JjM2ZOSGFGVUN6dHlHbkdjN185V21vaE5uQXJ5YzZ6cWt2bTM3anhEXzRHejduZE4wZkZGZkliSW5rdVBEd0phZEY4QW92V3RjLV9IdUhxWFIxLWxydw?oc=5",
       "published": "2026-12-31T14:03:50+00:00",
       "source": "Primera Hora",
-      "platform": "Website"
-    },
-    {
-      "title": "Buscan a hombre de 86 años desaparecido en Coamo - NotiUno.com",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUldweUIwaE5vcGl2NnRpSHNzQXVaMXd6NVRWVTFEMk1pRmJobjVHTFhQeWtZUmFRa1dMbFV2bmpXaUF0RmdyQThEOTlRMDBkNnIwQ0xDOU5QZE9pZ2pUaUQ2bzZ3dGFNTlFoOHBJMERScUFucTdldzVmUjlNZEkzMUxMSldaSFM2NEF3aEVCOHUtdzhRb1lic19fWVhtMGU1MnhVQ21EMkNTTWxOZ1hoRDBrMGFMTnhRSXhoeDdqcUUtdHJfQ2NuaHF0cjN0dDNCNTZac1hhWWg2N2l3OXAtNnRpekl2RzQ?oc=5",
-      "published": "2026-12-31T14:03:00+00:00",
-      "source": "NotiUno 630",
       "platform": "Website"
     },
     {
@@ -2733,6 +2775,13 @@
       "platform": "Website"
     },
     {
+      "title": "Habla la Alcaldesa: Gurabo explora mecanismos de energía renovable - El Vocero de Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNUdRbHRrNjRKTXNmblBHZERKNkRCU1luWTdEaTZDOEpjMEI4djdYS2c2YlIzam95bEhFeGkteER6ODEwVy1ocnh2RDBaNFZzNFRQTVlsX3FTdmlfcjFvUHIwWHBvRUw5RFFGdXR2YkprWTd6UGFXMDVfeHRfaUtKN3ZjQnYweUEwaFdnWkxQeUxpZnp5bm1EY2NvUktHTlBRWWJoaDNxaW5TdlhGNUdIOTl4QzhWTUdVSDVaMnBMUE5kRVlKc1pmZTExTmp5dFJqdUtwR1ZVSzJ1eXAwbHlDSWhfc9IB6AFBVV95cUxONzBDX3B3WlFNZ29FSFlaakd3aW55ZER1dzlpWDM5ampvNnlzWjdNbjVuN05oOXNtWUhHTGNnZVlzekVrM3JLTkxrU1d3ZjVBNXQ0WDVTSjhvNHFkb2Y5ZGllLXJTWVpGWW9EUlJZWUVxdUF1M0dTUUlLc2YyTlJjT1BaeWhtVE44TGt5SUFoTk1lWjJMSWtfMVhEZFZxSlVlNmRaM2NZYks1aVZHSUNrVWc2S2xlV3RsUlA0S0pkZGY4N1VpeFF4em1tVzJ2MlFkdjlYQVl5ay1FSUl3RHlvRk5MTU1TU0FR?oc=5",
+      "published": "2026-12-31T08:00:00+00:00",
+      "source": "El Vocero",
+      "platform": "Website"
+    },
+    {
       "title": "¿Llegará a su fin la quiebra de la AEE en 2027? Esto anticipan expertos - El Vocero de Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNN0xTWUMyLTFRcVlCMlU4V19UUWZFNVM4ZGZDUmszb2RiZjB2bHlmODkteDF4RzBtdEgyTVg2SUoyVHdiRUV2TWd3T0l0U28tTWZzNWMwT2taSy13VUZlT0JiQncwelRCNjNwWDJhVFJBOTJwVWN2SzR0a3FVdmtKNlhleE9UTUFpTXVUSGdrN00xM0RQVUpHR3BZWElMck9xMUxsY0lzWmNaaFVtZzJBa0loaURGSzc0Z3k2V0p5MG5kR3pET3lGb1VuWkEwTmpiUV9sMHpWZzFDeHVoWW9oSk5RdEloakXSAewBQVVfeXFMUGY0YV9sUmZZbHI4WFYzTE81NmVkVVkyQkxiejB0T1RUQlloTTVCOHlHSWFJZElSdVZuTERkV1BKQ2d3TWZSYk92R3BYN0tNMG1Pa28zM014MWtGRWk3V2RvT3gxbVZ4TnBVLW1mdGhpWER1NEw4NHZZckRHbVpqblFuUExtUDZQaFpqN1pwYktnTDhGaGhyaEtVaXNQTnVKZmgwY0pFUWtmR2UtNFl4X3NHend6MlkwM2EtMWhvVGpESWNmUXZLbk9VWUVxbmVpLUZ0bW9hRTVBM3ZNdmMxeS10RU9TVUFvWWQ5eDg?oc=5",
       "published": "2026-12-31T07:59:00+00:00",
@@ -2838,6 +2887,13 @@
       "platform": "Website"
     },
     {
+      "title": "Turismo proyecta cerrar el 2026 con cifra récord de pasajeros de cruceros - El Vocero de Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZjBsNGFMTnliV0VHa25rSS1falMybk9KdV95MGxFelQwaVhnZDJ5M1l4STNjdnRLOHlNNFl0RjFPSjJXYTJET3hkQUQ1RHJ3RUZfZVg5QWFRRW1YLVlMdGNoWnNyeWFiOS1TbmVLX3ByNERGVW1CcHRTbWlFRWJqVDVVOURmeXZCMWE1VnJGU3dnUTR5S1VQYUgyaFdRSjZ4T0lpVzc0UV8wOHNROW9BcUdTQXVoNVF4R0hKOUVRaVhJRTU5OHZXT0ZnSGIxNGpjaFB6cDBGNF9vNDFYUzZQV2NvVEs0ek1MR2E0R2JR0gHzAUFVX3lxTE9LZks5TmFUZC1OTDZnS0wzSEtSVHgwQ2VkRVRGc2pfUHJmUmJNTzhBVjhHUHEyS2pGQk10MVNKRXhMMGVWd2JKemhQd0tNMHFOQ01HQ0lYOE9Fdk5adF9YTHBPZ2V6VHZaSXNTVWlpdnYwd2xTS2FDVEpOSmotNTR0UzhKYVNnaWJNaDBSY3RHZGM5Mm5QYjA0eFN2b2w1TE1wWlFIYlpMNWtJNEhZVlV4ZURwNDBYbldZSmMxb3pVV2dIVS1wUmIwcjRyTjRjUDBTMEhxck5NYndTejVGZU1hUUpERGZhRFRndUhheWJrZC1fWQ?oc=5",
+      "published": "2026-12-31T06:09:00+00:00",
+      "source": "El Vocero",
+      "platform": "Website"
+    },
+    {
       "title": "Subvencion · Temas - NotiCel",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YUUhiLXBYLS1TZjVSVGcxSFZ5Q2M1RVpzTHVVZVdmT3hXQTZsdU9WbHNIU1VDQk1mVXlFWU5STW0xaGRXUFQ1eDNCTQ?oc=5",
       "published": "2026-12-31T04:41:12+00:00",
@@ -2882,7 +2938,7 @@
     {
       "title": "¿Regresas a vivir a Puerto Rico? Lo que cambia con tus beneficios, tu licencia y tu plan médico - NotiCel",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORk55LXZxeDJxaTNQVDJjalYtanpnVnlSd29GQTJjaE1vNW5GWDdDa2tWTmlrbmNPdEMyaUUwYTZWd0k3VEw5Vi13ZHBONlR5bDJ0cktSZ0hWYmRHb0JtOElwTWFaYUxoT09TdTI2MTNQMXpNRVJDcl9fUE1qUHRrc1pYLXpWLUY5SHM4OGhSN3RzZi1uaXFtNlN1azh1d1dhaWgtNHBUVWdZZ2NQ?oc=5",
-      "published": "2026-12-31T03:23:00+00:00",
+      "published": "2026-12-31T03:39:16+00:00",
       "source": "NotiCel",
       "platform": "Website"
     },
@@ -4301,6 +4357,13 @@
       "platform": "Website"
     },
     {
+      "title": "El mismo sospechoso: empleada frustra asalto en panadería tras robo similar en Wendy’s - Primera Hora",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbTN4R3pVbGZhbTdlbi1nYUNHLWl1N2ZCT2U0VnR1WHMxamVOOXlxbzRrUlZvMmxZLXJoRUtFMjF1MVBPd3NoQmVZOGVIbEFmemtYRTkwdmh0ZS1DdlRrYWJiYkh6ZktZS0FoWFBRSGFtZ3BCSnhlVnN3SFhBQ2ZDQ0NreURKc2FoYVFzUjQteTRLckZHYWd1UkxiclliZndPRktaMXUyWUxwX2pldFVhRWplX1BpVkg3SDZ4ajBxZy1GZGUtbzdRUjlwcUNGTWd6OW5leEtFdU1WZw?oc=5",
+      "published": "2026-12-30T16:51:08+00:00",
+      "source": "Primera Hora",
+      "platform": "Website"
+    },
+    {
       "title": "Vuelven las cavernas del Río Camuy! Descubre cómo visitarlas gratis - El Vocero de Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbkhyTGtUc0xNSGQzZ2hvWVIySWVBMFVudmNwdGhHa2YzM0VFQzRMdGJhX0NEZXFuTjJwcUNkMTVLaDItcTBDS1RiOHpVOXN5azhDN1NrUU9oN0RTNnNtSEdDNG5NNkphbml1TDczVGNob21oeTF6ZmczMHpEVkVZZEczWmtNN2VYN3FncGNqdVl6SmVFczJBQmJFWTY1VTlvajliOEQwS2hpbmd0VDhJVFNIU2tKaEwweEVPb2kzR01zdk42ek5EVi11bFZMeTFWdllLdTA2TUpLb0ZCU1d0bzVrbWXSAeoBQVVfeXFMT2UwbVdWNmRlaFJjZ0JtUVBlYV9Pc1F2Rmg1YmRUVl9XOUtTQU9taWhoMjAzTlFuMEJDM2hMT2hKbWY4Q1ZnaVRNcWV1WGlpZFdSM29McFRHeFQwUXJCLWRpUWZCZ00wMVcxcHBhblRsQktFZlpSVzlLN1FlSGtESnNwcFdhS3hya3p0clJXWWtGR05sNjZhM2RXTXVKQmZFWjNhTF9nRjNWRmFtOVRaWGJoNHpZYXgxYnhlSmlpR3kzeW5ZZG40RnFyOVFHWmMwZ2FvVEpDV2pjUFY3eUt5ZS1pWk5wYVRDYTBR?oc=5",
       "published": "2026-12-30T16:51:00+00:00",
@@ -5705,13 +5768,6 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iSDVzNksybFFNNk9LQlgxTE9FZDFESzdWLUdOUG0zTHlaVjJOU1pfLVNIWDkxdkFoVmlKeVNqQmswOVpudk9FXzNFOTEtWmQ4TlUwV2ZLdTFCQQ?oc=5",
       "published": "2026-12-30T10:34:05+00:00",
       "source": "NotiCel",
-      "platform": "Website"
-    },
-    {
-      "title": "Empleada frustra asalto en panadería una hora después de robo similar en Wendy’s - Primera Hora",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbTN4R3pVbGZhbTdlbi1nYUNHLWl1N2ZCT2U0VnR1WHMxamVOOXlxbzRrUlZvMmxZLXJoRUtFMjF1MVBPd3NoQmVZOGVIbEFmemtYRTkwdmh0ZS1DdlRrYWJiYkh6ZktZS0FoWFBRSGFtZ3BCSnhlVnN3SFhBQ2ZDQ0NreURKc2FoYVFzUjQteTRLckZHYWd1UkxiclliZndPRktaMXUyWUxwX2pldFVhRWplX1BpVkg3SDZ4ajBxZy1GZGUtbzdRUjlwcUNGTWd6OW5leEtFdU1WZw?oc=5",
-      "published": "2026-12-30T10:33:06+00:00",
-      "source": "Primera Hora",
       "platform": "Website"
     },
     {
@@ -13380,6 +13436,13 @@
       "platform": "Website"
     },
     {
+      "title": "Expresiones de la Gobernadora a la exención temporera del presidente Trump a la Ley Jones - Gobierno de Puerto Rico (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90Z0Y4WGliNHdsUll2aVR1QktyQVBUM1NwWVpWam5MWUZRck92MXB0NWdxZTc1ekZzcTlZbEZCQXdXNlNSRnVwTE1pLWM4RS0tM2hJQ0RNQTRVWGZEampWSFNGT2NyOHhnQ1dmeA?oc=5",
+      "published": "2026-12-28T08:00:00+00:00",
+      "source": "La Fortaleza",
+      "platform": "Website"
+    },
+    {
       "title": "¡Bayamón se lleva el primero de La Final Brava! - NotiCel",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tbkhxcU1aeTlvX0R3T0NtNnlydkNkUDdNTENGMXlYTDI2d2pTMXg1bTR3OHVuWFlUTmtSSDdoSGk4VExiODFuTEtrUDdVR2cwVFRoMmdNYlJPOUhwS1ltVA?oc=5",
       "published": "2026-12-28T07:59:19+00:00",
@@ -19995,6 +20058,13 @@
       "platform": "Website"
     },
     {
+      "title": "¿Crees que Estados Unidos hará una intervención en Cuba similar a la que realizaron en Venezuela a principios de este año? - NotiUno.com",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNN090M3BLcGVGdThjbmVPZVhzVFlRY3NWSXFNLVluc2RsRlBQeFRfbFNSVDd4UHp0dHZ1emlsWGVaX3huamRuZlBhOWJwYmI5LUIzZjkxTlNqS3U0dE5WTG1jSmlvRTlwM1FuUFlJNHFTc0JuOVBiU1l6aGVEdVJRZy16S0xCckhwT1BaRTB5aEZyaXhnU0NyUVg4WUU0VVRGamZCU2hlTlZMRnd2MF9kR01kUWRkUFdZV2drNmFXeUdZZ1VoSmwzcU80MkdLTnBFV3p5aVRSWHZRSmRhMUV3ZEhyT1NzT1hVcW1BWk55WU04Y1piUk5rOC1lU1NKZkU?oc=5",
+      "published": "2026-12-18T15:41:49+00:00",
+      "source": "NotiUno 630",
+      "platform": "Website"
+    },
+    {
       "title": "Secretaria de la Gobernación recibe la renuncia del secretario de Hacienda - Gobierno de Puerto Rico (.gov)",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSmd0SW1lc25qN3dkSVpRc1g2c2xZd0tCMkZ0STlnek1Xam1uZS1oV25oQ3lNcG1iTDl0cHFheEtKNkM4dVJrYXdXdnl5WENYYTgyUkZQaDlKVEZ5U3EyRjI5VFQwZjRMRjBvNHFzYXV4dHlMdGw2bmZiT2x2NU9nVDhRUmIyNG5nOWNPb2x5VklyX3VmS1lEaEdJd0oyWVpUTTg3RTlkcHFfTk85S1pF?oc=5",
       "published": "2026-12-17T23:34:48+00:00",
@@ -20041,6 +20111,13 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1cklMeGZpQjYwWkpKMS1qeHNCQ0hUUE1jNlZDZjlzSFYtMUduYWF1LXRoTmVJQ3FTTHo5WW1zRGxJUG1pV01IRlJOM05RU2dkZmpuWE1ZZ3puS1BCZHfSAWNBVV95cUxPa1p0dUFXNnVWSFkwWXcxVENQZ0ZhZ09rRWh3cUUzck0yYjBLM01xWmw3N3loTGw3ZVJaN2xMYnNnc0t1S3VlYmJwU0U0YzBuc3dmZERwaG5IUDhNX3hYZEtrN1k?oc=5",
       "published": "2019-07-01T16:35:22+00:00",
       "source": "Radio Isla 1320",
+      "platform": "Website"
+    },
+    {
+      "title": "notiuno.com | Primeros con la noticia - NotiUno.com",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE5GaEVodkRVQkQ4SGlDeTVFQVNrSE1MOGh4U1JQd3lPLUJvbWtIUjlROWF1TUpQRGxVakVUNQ?oc=5",
+      "published": "2016-06-14T07:31:58+00:00",
+      "source": "NotiUno 630",
       "platform": "Website"
     }
   ],
