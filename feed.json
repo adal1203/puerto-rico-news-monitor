@@ -1,12 +1,26 @@
 {
-  "updated": "2027-01-01T02:04:01.322262+00:00",
-  "attempted": "2027-01-01T02:04:01.322262+00:00",
+  "updated": "2027-01-01T02:58:57.757182+00:00",
+  "attempted": "2027-01-01T02:58:57.757182+00:00",
   "posts": [
     {
       "title": "¡Feliz 2027, Puerto Rico! - Metro Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mUVpmQTA1QURyb0VqbVJZeXJlSlRYZ3VyZ1IzdlRkd1NTLUZzQ2IxeUhvVDBaaEo3UGNBOWQwd2oybE84TGdVWkFkQnlPRnVGblVsWXVvZTg1Njl3UGpld3VnVDl2MGsxcktTU21pU2NJUQ?oc=5",
       "published": "2027-01-01T02:03:19+00:00",
       "source": "Metro Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "Siguieron los arrestos en El Salvador bajo la llamada “guerra contra las pandillas”: 3,056 detenciones en 2026 - Primera Hora",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTXppYjUxMk5udURuWUp3bWlYLUZXWVhqTThqeUI3Qi15WWVyUHRlRDVSM1NMWGFXalJ2T0U1NThsSlA4Q05SME14UF8zcC1YeEFKNXRrbFkyXy1veHY2clh4UTlnSVBRSk5vcnZ3bTIzR3IzNm9NRVpSdnF0ZE1pY1dvQmVtVFpEa3FGTGFFVVNUcC1ZUC1YQkV0ZkUxUzFWUms0Z0hqSlRWb01lVXN3Mk11NHhPV2Ytc3hxbzZ1cFRnWnFXSmFUZmM0M3lEZnJzM1loRzMxa21BY2owdVFRMFlhbDk2UEtVOVJuZg?oc=5",
+      "published": "2027-01-01T01:50:00+00:00",
+      "source": "Primera Hora",
+      "platform": "Website"
+    },
+    {
+      "title": "En vivo conferencia nombramientos despedida de año - El Vocero de Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZXREUFhuMzlRVVpQZ2tVdVdtZWN5NTlocXhRWldmMExvRHNpRHd0a3ZsQm1HX1NwQzlXQ19kNG0tTzR1RTZfVl85RDJjXzJ0WTMxTUcwS3Z5WFU5Zk5QZmNITDAwdWZVcjBoWmI3QWt2V0RWT3V5TGx0bkRVRWVTUGtMVTJmQ1NLeDZSZ05kcEtDVngyQTZfVjR2MldMdEVBMEhZckRLbkx2bHpVNTdhLUx5TDRYQnpaZ2JUVlZLbw?oc=5",
+      "published": "2027-01-01T01:40:35+00:00",
+      "source": "El Vocero",
       "platform": "Website"
     },
     {
@@ -28,6 +42,13 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVB6bjgzLUdTWW9mNUlBZng5anljaXdfRGVyZVdXaVVlMlVobHgtWGp5UDR2d3ByZXhTYkVWdnl5bU9UY05HemZ6NFh6b3dhX1RlUWZxd3FzUlJQWlNwX0sxOFpQQWdlRXZTM1VYVUJtMFF0TU9PQ0phQzhnalhPWlUtemowY2xFdXRraGpDLVNNV0NSM1ZUc0hwWEtiUVhOVHR0bExPNWFpSEVwZjdHT1AwLXVwcVRxQWlkb0J0T05EUQ?oc=5",
       "published": "2027-01-01T00:30:00+00:00",
       "source": "Primera Hora",
+      "platform": "Website"
+    },
+    {
+      "title": "Fin de una era en SBS: Sale Raúl Alarcón como CEO y nombran a su sucesor - El Nuevo Día",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcXExNGxZUDRJcm1uVnBFY1JXQl8wdUg0Q0hacVVtRWxCa2dKTEw2b05GZmpLeUNIN21VaVdya2trV242VWlxU01sR2VYam5SMlJpZU9XM1RSd1hqRm9NQS10ZkxQQ1hFVi1hcmdlYlpaRXp2V3lWQUdhQWFSSnd3Vk9OTzVTdDgyVEZxdXFkd182MzE1Rk1ON0FBU0pJMFE3Yzh0TF95MFVTQ3dxNnNJSG85VGczRzBhaDhLbzRBMW95aFpaLVh2VEljaThyZw?oc=5",
+      "published": "2027-01-01T00:25:00+00:00",
+      "source": "El Nuevo Día",
       "platform": "Website"
     },
     {
@@ -140,13 +161,6 @@
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wWGVEYk5JU296djdJck1kdUxxZVg2YmRNbjF0U0N3ZHV2LXltVzZJTFdqbGpRNG9GREJoaFJrZjBlWnlNZGZJNw?oc=5",
       "published": "2026-12-31T22:31:33+00:00",
       "source": "NotiCel",
-      "platform": "Website"
-    },
-    {
-      "title": "Fin de una era en SBS: Sale Raúl Alarcón como CEO y nombran a su sucesor - El Nuevo Día",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcXExNGxZUDRJcm1uVnBFY1JXQl8wdUg0Q0hacVVtRWxCa2dKTEw2b05GZmpLeUNIN21VaVdya2trV242VWlxU01sR2VYam5SMlJpZU9XM1RSd1hqRm9NQS10ZkxQQ1hFVi1hcmdlYlpaRXp2V3lWQUdhQWFSSnd3Vk9OTzVTdDgyVEZxdXFkd182MzE1Rk1ON0FBU0pJMFE3Yzh0TF95MFVTQ3dxNnNJSG85VGczRzBhaDhLbzRBMW95aFpaLVh2VEljaThyZw?oc=5",
-      "published": "2026-12-31T22:26:09+00:00",
-      "source": "El Nuevo Día",
       "platform": "Website"
     },
     {
@@ -941,6 +955,13 @@
       "platform": "Website"
     },
     {
+      "title": "Cayey celebrará su tradicional Fiesta de Reyes - Metro Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU21yeXJjOXQ3NlhlY09oRDcycGNmbzYybk9IS0hVTVpEcENDQXp5bHRhbGlhdFRNTENReDZoZjd4cGJuRThzMlhLejg1NG5paWNUSHdDN2lhd1h5WFl3X2dRZmVjX011RDl5UzBDb1pvOXNiQnp0TmJvRm1XNldweXB3cm1UcVRKcExGYjUxNHpKaWsyRjN3U0NXRQ?oc=5",
+      "published": "2026-12-31T16:47:21+00:00",
+      "source": "Metro Puerto Rico",
+      "platform": "Website"
+    },
+    {
       "title": "Cuba merece libertad y democracia - Metro Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SMDdwNXJielJHMmoxSlljRHpZR2RoSEFLS0w1WVdveHRNNy00V0dlZzluc3V5Y3R5MkdmMF9ycjlTRnY5Y05nR1l0NVotaVlMZnhwS1IxanA0NnBXTnBHb0lVLVhYTjlJSl9wVG5Ga0V2NE9ncjctSXB2eVh1X0E?oc=5",
       "published": "2026-12-31T16:44:45+00:00",
@@ -951,13 +972,6 @@
       "title": "Solidaridad con el pueblo cubano - Metro Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkNEZNWWlwY2JhZERPMlhZaVhXQzFKN08wTDR4X21HaEszQXc4S1J2ZWJwWWZJV2JuVEtod2ZXT0dYLW9HQWhYNnFKVGQzOVdlVEFSSXlUUkszZFljZ25XY0s0cGJOT2dTZW1FVmM3bXBtcFNrS2h2Tlc4RC1EQQ?oc=5",
       "published": "2026-12-31T16:44:45+00:00",
-      "source": "Metro Puerto Rico",
-      "platform": "Website"
-    },
-    {
-      "title": "Cayey celebrará su tradicional Fiesta de Reyes - Metro Puerto Rico",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU21yeXJjOXQ3NlhlY09oRDcycGNmbzYybk9IS0hVTVpEcENDQXp5bHRhbGlhdFRNTENReDZoZjd4cGJuRThzMlhLejg1NG5paWNUSHdDN2lhd1h5WFl3X2dRZmVjX011RDl5UzBDb1pvOXNiQnp0TmJvRm1XNldweXB3cm1UcVRKcExGYjUxNHpKaWsyRjN3U0NXRQ?oc=5",
-      "published": "2026-12-31T16:43:10+00:00",
       "source": "Metro Puerto Rico",
       "platform": "Website"
     },
@@ -1055,6 +1069,13 @@
     {
       "title": "Sobre 4,000 pasajeros afectados por retrasos y cancelaciones de vuelos en Despedida de Año - El Vocero de Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQXy0yeEljMmJoZGJlRnVNRGJUcWFycThIektJZjJ5WDBDMGFXRW5MR3h4QWhFalowSC0zYUZfYjY3eTlXQ0Y1Tnl3bFI3NDZoVEpWeHQ1ZEppVHluTElzX1F4TkpJME1nQmFUczZKbkxHZXMwZXlXaVViUTZ3R3JFb0h6WHhVQm1OSnN4T2xENk9BcEp1WlZIMGhaSGFEemRyOEhyRHkxbTlPVjBrdnZmTTkxMHBidmEzUHFhQWt1R0RsSWFRRnRVTUxib3F6YzlMOHRiOFc3S2xwd042bHRydm05YlVfTC11UmtiQ0NISFdUVWFHeWVYSUVBZlZqNDdTSWJwR2t6bnNnYmhOb0HSAZMCQVVfeXFMTWJkYUEzVVQ3emhxVkV0NFJKTWtPUURRenFiN1ZUOFo5bVBXQjc2SlBfeTlmcGxjckllckx0eW9SZ3NmRHB2MkdPRmNQRHR5eVJSS1l4eW9IZTZFQ3FneEVGUEVuT3N4Y3RUSGpGMmdqNU10VEowMTVCb2g0VEtLTkdjWWwzM1F4OU1FYVBMVEVWbjhUZ25xQTN1RVhya3RwaWZZU3Y2T2VNb3FGSUJTV1B3bzdmSmNfZ2hPWnZEeWQ3eFpkUTcwTzBBZmlDUm9IemI4MzB2cVJWMUstck9WQnN2MDBLZVljNVJuVjJZSVhLb3ROWmdZZF9rYTRrSWtLRG5IYVFfWkYweDVKREZkWlFDRFk?oc=5",
+      "published": "2026-12-31T16:18:00+00:00",
+      "source": "El Vocero",
+      "platform": "Website"
+    },
+    {
+      "title": "El ataque estadounidense a Cuba desde la mirada de quienes vivieron las explosiones - El Vocero de Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeHdHMXZmMGpaelJUdEtfaUUzWDZoWHFNdnFKN3loMzhPd196a0ppR3NPV1BkdnhpdEljVUtlSWdqejR4QWFQMkxDWHFKMmRVVXFDTzczZ2hzRkM1MmROVWdCc3RzQ1M5bWxNRmxDWmNjVERCWFo3QUZkRXlNdE1HcFJ0MkVxci05U2RJRUtXdWZDX1RHZTRLaExadWU2U3E4Y00wMUtCaDh1Z2o3ZzVkZVVFbUs0Y3JzTm5JZW1yV3pZQ0VwenpSc0RpOGpEdlozbklCUThzZmJyQ0ZoV0NvbS10Z1BpZUtWR1REaTYtWVlyZEY3anRzSy1XNNIBgAJBVV95cUxQSEtkb2FRb2E0dEZJOE5UeWJ2cmFEYkNOdmdZOWtnVlBIMHdhNE53eF9HRVZIMDNYclc0THVnLXViaW1QUjh3QU1lbzVWQk9mdGRUaVBuSjQwVENDTTlXRFluNXpRZi1fUnBVd2tnLXEyZjZFNzNNRWcwXzI1VUtUOWc5cXBFSlhTdWlmUTJVZ3RZODMwTmVOelFBYjM1ZF9yd2FLdjB6c185akFpRF9NLVU5cEd3OExhaFVYNHlJQTFoS1JHTWRoZ2Rkdlg3OGhtdW8yUTZ3U205X1dNN1pBTFduaVd3MzhudnJhUDRSTWlRTDhvT0FfZG4yeG90T1B2?oc=5",
       "published": "2026-12-31T16:18:00+00:00",
       "source": "El Vocero",
       "platform": "Website"
@@ -1918,6 +1939,13 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMXpTUHljLUsza1N3aGtvMDRNcHpiUzZLWFVETVgzNTBqZ01tN1FXRUNOc1ctMzNPRXB1MlppWXFxSmtZX1lLTkJLRWJYMVpnb2kwWm1pUVF6Z3dDck5jeUFOU1VOcWJqQ2s2Y1o5RXgwX05XaU0xTzNSN29WeElEMW1LUFdVZ3BHaHR5cmpnZF96d2lNb05PY1hROGJMOWxvaTRid1lFeU1fdlg1TWsxay0wc1UwSGpZc0RRZDU2a0ZvSzhPbE1LVW05WEtiZmdIWkE?oc=5",
       "published": "2026-12-31T11:59:25+00:00",
       "source": "Primera Hora",
+      "platform": "Website"
+    },
+    {
+      "title": "Padre Orlando Lugo señala \"no existen oficinas al sur de Puerto Rico\" para agilizar incentivos - NotiUno.com",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOV3kzYnp3a0lvcC0xNGZGZGxnbnBoS3QxT2JqVnJhSGpVeGF2Y1BLek5RYTZGOHJuczIwQXUtbXRQejU4LUFyTDhkcDVZa3NTeGtrZXZSUDVtQ3dGMGFYVk5VVU1kamVHbTBMU3ZzT3dyODNnbl9YQUlmeS1lazFWOE94R0xFWFcxSDlxdkEwXzJhRVI4Mno3bTFnV1E3cGdISHhqbTFyYjFXWmlFNFVsSmNuMU42OTdYRjZBSnVYQ3ExZ1l4ZXBWbzVIWmp0dWUwT05ubVJTRkxRMDFwTG5wbjJra0hWa3pGNjBB?oc=5",
+      "published": "2026-12-31T11:58:00+00:00",
+      "source": "NotiUno 630",
       "platform": "Website"
     },
     {
@@ -3706,6 +3734,13 @@
       "platform": "Website"
     },
     {
+      "title": "Jenniffer González aims to move forward with permitting and tax reforms in 2027 - El Nuevo Día",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdHJXV29uRldIZl9veDNIeTVPVVA3UUxEZjQ2MENQY3h0cnlrTG5aVWxIZlQtRnpwbjNaWjkyTFFJZ3dRY2tjeV81OVp5aENUQVg0SEtEWTRTTkNSd05hVU8wY0JubWw1M3RYS21CVnFETERuTnEtRzY1SnBZMVBKUUJLaWlkV01jNXdpbkJLSUdiR2NuZXd2UjlyU2xyMFZrbGJlWXYxWE41WjZxOTlZMjY2Z3kybkFMTFBJOEZUY2RpbnNM?oc=5",
+      "published": "2026-12-30T19:35:00+00:00",
+      "source": "El Nuevo Día",
+      "platform": "Website"
+    },
+    {
       "title": "Niño de 11 años asume el máximo liderazgo religioso del budismo en Mongolia - Primera Hora",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOURVZGZ0UTN5dFNTOERwRkd3YVZjV3poUjlPY2pBUjRxMGJMUmUyRFVJZklJMjVMRHhjYnYtVjVHd1JWcXRQMDJEVnhMWm9lQmM5eGltaXN1eHNrT2pVMWczYVNKUVhYbW9PendWQjlfYVduNnpkVTliOHF6SkNoZWdnRk9Pa1lPdU8tYVhGbEtLbWpjdGN3OEpxVFVWYklXQTUzanVMV3lxanZlZFktemtIRmEydmxDTVhjMkplYTdkZU0?oc=5",
       "published": "2026-12-30T19:34:02+00:00",
@@ -3876,6 +3911,13 @@
     {
       "title": "¡Continuamos repasando los acontecimientos que marcaron el 2026! - Metro Puerto Rico",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTFldV95a0FJbVdfdjQ1Mm9jTnRpZ2hYQ0dzQnlpdTUxajZtTS1DYkxCci05NkxjM09sNDBTMHk3NE8wb2R1NWo0UHlCRVhXeU16SzJ5eUZaNFgydUM4SzRTTTFfOGpSeUxITjhKcElGRmJFYVNqRkdGSC01MnJRMXprUWV3QXVvSEdPSHQxcjljSjk0XzZRWU8wY09uWkQ1ZEJPM0VEeFRmUEpzQ2dwR1lNa1k5WG9PUnVxcjZhRTQ?oc=5",
+      "published": "2026-12-30T18:25:24+00:00",
+      "source": "Metro Puerto Rico",
+      "platform": "Website"
+    },
+    {
+      "title": "¿Qué acontecimientos del 2026 recuerdas más? - Metro Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeE1YbVhBcWxNc2l4Q0I0RjVxMnRlNkY5bnpUa1RkR0UyeDBOS1hxNW0zZjNibkpzemt4aVhEMmlRaFhRcjBJUHB6Zkx2aEQwdWM3Zmg5RzZOUW1MZzE3NlBOYVpjQXBoWVoxZmJVQm1tN1I0OU5aV2R0anV6TVJXRmcwd3BrY0xZOEZsTVM3LVB1T0VDYjZSTkNDVEhSWjUyMDVqNGdR?oc=5",
       "published": "2026-12-30T18:25:24+00:00",
       "source": "Metro Puerto Rico",
       "platform": "Website"
@@ -13142,6 +13184,13 @@
       "platform": "Website"
     },
     {
+      "title": "Gobierno lanza mapa interactivo para visibilizar el ecosistema logístico de Puerto Rico - Gobierno de Puerto Rico (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuMzE4WFloNjkxZWJjWkhfRjdVVC1NX2V5STVDbGlnNTk0eV9tcFhzS1Uyb1FmZERYUHNEMmN5M0IxbjFLUk56TDRGUkZtS3BXZThLajB1WHBRQUZSZE1UWmdYeWdjNGJnN3BJa21n?oc=5",
+      "published": "2026-12-28T08:00:00+00:00",
+      "source": "La Fortaleza",
+      "platform": "Website"
+    },
+    {
       "title": "¡Bayamón se lleva el primero de La Final Brava! - NotiCel",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tbkhxcU1aeTlvX0R3T0NtNnlydkNkUDdNTENGMXlYTDI2d2pTMXg1bTR3OHVuWFlUTmtSSDdoSGk4VExiODFuTEtrUDdVR2cwVFRoMmdNYlJPOUhwS1ltVA?oc=5",
       "published": "2026-12-28T07:59:19+00:00",
@@ -19796,76 +19845,6 @@
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb280TjRKX2NyVHJUZ2U1Y25JdGtXdDgwVlZvU1NHbkduLThuSjZXMTBfeWk2cjh3X3hMSGlFd0JJdzlxNG1zVkt4eHA5YlQwZG5ubE1QbkxNWkc3WDZ4emNkbDgxNnVTZ1ZSMUlhNk82NDkxUldhdUVnWmhDYVZzQmQ3SlBNYm5tYkR3S01UdFpUUnFZaWRueF9oSWp2dk8xSHlLNzI0cTlnbVNlSHZxanhYbGJuZld4Wkp1NTlWZ1E0SE1wbDMxdnhIVQ?oc=5",
       "published": "2026-12-25T03:08:00+00:00",
       "source": "El Nuevo Día",
-      "platform": "Website"
-    },
-    {
-      "title": "Noquean a Jake Paul en Nochebuena - El Vocero de Puerto Rico",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWTA2M0MybGZDb0EwSWJQMWQ2UXB0U3hxeG9jRmo0QVhQYjAxZ3ZfeW9NM1BBNFc5eE5vZnNEd1hjY09maTZpNVhhanhqTHdvcldCZUM3YS1oMnAtYnRRVG1Gd1lwSkM2d3EtcWVzZVhqVi0wTGt0S0Z2YURaYnlpSUg4M2ItdThDUlNqbGVicWdsTUdWd1pnNEpZV242MFFYQjdhUUNUN0pwa0R4LTd5Y3dvWE5qNWlG0gG-AUFVX3lxTFBPVTdMM1ZOamV5aGhYNG1NRVI1SkZ3OG16ckhmWlRISEZNdVZiYUlLWW1KbzlMaEwxRUFBSHZnOW42X3N4WG03V1hEQ0c3Y2lzOVlJRW1XajViQ0U2Y0owVlZjUEwwMU9xR2hDaTNTV19HdDlEMzh5SC1NS3dscUVHXzQwQlY4bjFVcTAwbEJVTEdsU3paNWE3T0Y1V201WTFZUDNUdnRaaUpWNF81X2dZeWtxVDl1WG9oVTAtSGc?oc=5",
-      "published": "2026-12-25T02:58:00+00:00",
-      "source": "El Vocero",
-      "platform": "Website"
-    },
-    {
-      "title": "Los mejores memes de la semana - Primera Hora",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGtzWW5oUnM2eG1NTDctWHpBSVZaRzduaXJyek9fZnI4amQ5UE9SQjY4a2ljdlY1QVp4YU14NlM0ZHNvUEFVMXo5TnFBYTNnUnV1UWkxczZ1djdZY0cta3V2bUtSWFI3MDAwNmQxMUxJRGdXSUREWXdrTVBmZDlHa2pkSHpFRWlUYUNUUHBuOFEyTDVUUnZrWVdHOWdIdw?oc=5",
-      "published": "2026-12-25T02:40:00+00:00",
-      "source": "Primera Hora",
-      "platform": "Website"
-    },
-    {
-      "title": "DRNA prepara orden para prohibir el uso de carnadas para atraer especies marinas - Telemundo Puerto Rico",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYXZDTWdXdlFyVURVWmVfZk9RUmdWTzBmTDRCUzJRY1BqMVBKZ0ZnUTVKejQtTy1ZRGFybk9BWGZwSzVJc0hjOGNEaFpWSFI1WVNLMFRFV2w0Q2tRaFk4V0d4TWlZOHZISVFaSDZFSV9STHV3ekxkNEUzSFRJY0swcm85bXY5clpXeXlJcmQwbV9XUjVMTy1SOVFMWlhyQW9VeVpiUXE1VzZtS2szbFVUOHNoMGU1Q3JMQTRDbkJMOE5Rb3VmZ2RROTNEOGkyRUdkTGRWcdIB3AFBVV95cUxPSXNJamVPRnNDYVZ4alNHMkhjN3MxNnpkVnpzSEtkc2Q4ZG1aN2V6LVdBX3RxVlI4N3dDeWU1MHJvY28xR0J2aFlFQnJQWndGME5sZUU1ZUNBVGx2a3hCNEstM1M5Rms1SXZFQW8wdGRDTmRKWGF5ZzJER1pWTUhIUkthSElMVlNGa2lmTm9KcldHc0hBc3dxZkNVSnpXOVNyVmV2WldGN0oySXkxVEVxWnBsUzg0UVBlZHEzbmJQeHNQcEc1QnBMMDEyb2FyV1Z4cDQtVktQNGYzU1Zo?oc=5",
-      "published": "2026-12-25T02:36:59+00:00",
-      "source": "Telemundo Puerto Rico",
-      "platform": "Website"
-    },
-    {
-      "title": "LeBron James regresa a Los Ángeles para enfrentar a su hijo Bronny en Navidad - El Vocero de Puerto Rico",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONS12U0hUd3UydXYxT1J5T1g1NVdzRUtCWlgxdjRZeDFJb2lrOF8yQmZNU3Z4UUtTTXpFMUlMNk5yTjBUN0FFckFmQXhqSmFqejBObDcxWEo5S3lxM3NZa3Y0dVdUOEZNU1NGbWJtOF8xWTRKTlpTdUY3THF5bEVuMEVuNVpxUWoyY3h1cDJNbFNEOXlvWXVla3lZdDhfN21HdTJiV1d5UUFsZkJyOXhHSE9XR0poYzk5NGRpTG13ZE05RExRRzB6SkQwUDlNb09JMkdTTndOZjJyaExKUWhRa1N1RkFwMFF1Zy1Ha0M0cFlEZ9IB9wFBVV95cUxNVW5uZ29FZUJLc0xRUUphZlhuX0dCVmlkbk5PWmZBdFBaMVlKX1RNcDNtNEN3RWlGajlxNDFDdm55UWdWYVdFdjhvM0NoWXUzc1ZMM0JhUWFxdHVnNHQyS3VDYmd3Y0drS0hpX0ZTSkJMVE5xM2tfdTFBbXJSazBZOXZqVzRVLUdhTlZCckRpUlVkUEtQX2pmb3FSRUlqNHBLS1JzdkEwMW8xVDZmQXVPQ1p2ck9zWlMxQjdFMFpCTG9SSkZsMlRNOUFDaHNManVVcmFCUVA1bmlrNTZab1VMcW90RHYzSThUWG5ZcTdyZEVSR1ZkTkE0?oc=5",
-      "published": "2026-12-25T02:36:00+00:00",
-      "source": "El Vocero",
-      "platform": "Website"
-    },
-    {
-      "title": "¿Cómo estarán las condiciones del tiempo durante el Día de Navidad? - Primera Hora",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTzZSLWlsZExCOTJ2WkNHenp6OXhYdGF6N2N3MUNNTE5Lano0VS1vVmhpVzNzR19kSnZYd0JfdFBVOUJ5aEExME9vdnFHMjdWa0lvWkM1ODlFR3N2TjFOWVRMck5LejZERGctWnhWYkltZnJBRzUyWlJTMDlZeWE3S0YxeUhlb1N2d2d3WTdjQlZ0dEdwZFZRWlhRMGpQQ1hpbXhSZDhtMmtsT2c0dFR1eDNuUjllNk1QRXY4?oc=5",
-      "published": "2026-12-25T02:29:43+00:00",
-      "source": "Primera Hora",
-      "platform": "Website"
-    },
-    {
-      "title": "Festival de las Máscaras de Hatillo - diciembre 24 2026 - NotiUno.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNjdVQXNmcEhtck5jOEdmYU9RTUgwanNLZ2pKOXQwZjB1bkYxV1hqcGcwcmRHS1R5NFVrc2JtTTB4Z3d5NjRDc1gzclZVTVpVcFZJemZXWkdBcXBQa0lxcVdHdU1nY2NPTzRPOHNoSGZxWGdGVG8xdHB6QUIwWlVmaFd4NXlaZlo1US1uOEo4WjIzcldTN3BpLVkwNG5lUEkwREpwTXY4QlNfUzNJVDRhcWFwem9xVEZFd3RaTlRiQ0dUckJPQUE?oc=5",
-      "published": "2026-12-25T02:25:57+00:00",
-      "source": "NotiUno 630",
-      "platform": "Website"
-    },
-    {
-      "title": "Opinión | ¿Qué les traerá Santa a los famosos de Puerto Rico? ¡Aquí la lista! - Primera Hora",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX0p1dzNQR0FrWWF1UG1jZUlGNVNTV3RMZHNGeFdjeGI2ai1yN0ZQLVVUMVRsWms3QUJTM0pYX1JqTVU3TEpxUXNPTnhhaHkzUUpONC16VzBYTDY4LUM4TkZwUkozb3JtRThVS3ZYOGxFdzJGNTFWUzNpUHR5RDRoNTAzY0JTdGg5M1pubHNEMHVSOGJQM0tRQ0pXdUdLREltQWRHNWN2a1RtekotREJpQ2RiVkg0S3lFYkZjMi13SGdGQQ?oc=5",
-      "published": "2026-12-25T02:20:07+00:00",
-      "source": "Primera Hora",
-      "platform": "Website"
-    },
-    {
-      "title": "FOTOS: Así es la ciudad donde vive Santa Claus - Primera Hora",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYWtXN0FGNzgzM1h0SEdZb1lNd2NwRlk5Z3RQNFhkX1ZRbXpRaWlLUVBaLV9taFZjbGRab0VramQ2dmM3bXV3WHAtT2lpaUk5LW8yNkoxLXowNlpJRU9CZ1FhYWRRQzUwYWVyQzU4NW1hTFBvSldZZU1jS3M0UUxtWkx0RVhNR1VMdEZzZXNjOGdlWlZkMmRKOF9iTjdoZFhKVEJnYg?oc=5",
-      "published": "2026-12-25T02:18:00+00:00",
-      "source": "Primera Hora",
-      "platform": "Website"
-    },
-    {
-      "title": "La parranda boricua que sorprendió a Charytín a pocos días de casarse con Elín Ortiz - Primera Hora",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVWZGWWtialhVZkE1aVpjSXBJdXdfMkVCRkd4YWdmT0dyWDBsLWR5cjgtekFFcnNPMGdOWjdvMU1qVTEyVlVVM2J0SFh1V3R4Mm5fLWxLeTRwUTE2NHltRXhqTm9RWlFOS0ozSG9vci14Z0daekJfSGJlOGp2VlF0WTQzN0ZMOFJnLXh5UlBvaS1zNzJkeVpTMUZmSGJxbG1SOExubTFDMmxlZnBMZ2lzeXhKOEt4eUdmUUF3OXlLZnJnb0FRZUctNnp5RUxEYk12a1dJdUtPVEQyUUU?oc=5",
-      "published": "2026-12-25T02:17:28+00:00",
-      "source": "Primera Hora",
-      "platform": "Website"
-    },
-    {
-      "title": "¿Ha otorgado indultos la gobernadora Jenniffer González? - Primera Hora",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcGNjNkthdEpRVmgwak9qZHUxNXNQamQyTGVNd2p0bUJTcmNxRjlZenl4TTkxcWJaZUo5YVUxTWp4R1VkWmNUYVF1b1hHS1MtZDRycHBGRnpyMUptU3dLTjl5S2NTa0Z2dEhTdVpyT3I2d0F4cEFZakFaVUdWeDhSc3J5dzhBc0xhUUU0NkFzQXdJYjNpX2lXN2JZdjNuNXJCRDhsbmx2TGZWcDB1alBNU0h6SkZQTjg?oc=5",
-      "published": "2026-12-25T02:16:03+00:00",
-      "source": "Primera Hora",
       "platform": "Website"
     },
     {
